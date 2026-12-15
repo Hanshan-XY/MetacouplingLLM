@@ -1,5 +1,6 @@
 """Tests for knowledge/websearch.py — web search integration."""
 
+import sys
 from unittest.mock import patch
 
 import pytest
@@ -1550,6 +1551,17 @@ class TestOpenAIWebSearchBackend:
         assert "parsed 0/10" in captured.out
 
 
+def _sdk_transport():
+    """The HTTP library the installed anthropic SDK streams over:
+    httpx2 for anthropic 2.x, httpx before."""
+    for name in ("httpx2", "httpx"):
+        try:
+            return __import__(name)
+        except ImportError:
+            continue
+    pytest.skip("neither httpx2 nor httpx is installed")
+
+
 class TestAnthropicWebSearchBackend:
     def test_extracts_results_from_citations_primary_path(self):
         """Happy path: citations on text blocks give url + title + cited_text."""
@@ -2235,7 +2247,7 @@ class TestAnthropicWebSearchBackend:
         connection without sending complete message body'.  The
         5-probe diagnostic confirmed the same config is otherwise
         structurally fine; retrying handles the transient noise."""
-        import httpx
+        transport = _sdk_transport()
 
         attempts = {"count": 0}
 
@@ -2251,7 +2263,7 @@ class TestAnthropicWebSearchBackend:
                 attempts["count"] += 1
                 # Fail the first two attempts, succeed on the third.
                 if attempts["count"] < 3:
-                    raise httpx.RemoteProtocolError(
+                    raise transport.RemoteProtocolError(
                         "peer closed connection without sending "
                         "complete message body"
                     )
@@ -2296,14 +2308,14 @@ class TestAnthropicWebSearchBackend:
         """When all 3 attempts fail with transient errors, the
         exception propagates so the upstream MetacouplingAssistant
         can fall back to DuckDuckGo (existing behaviour)."""
-        import httpx
+        transport = _sdk_transport()
 
         class MockStreamCM:
             def __init__(self, kwargs):
                 pass
 
             def __enter__(self):
-                raise httpx.RemoteProtocolError("persistent failure")
+                raise transport.RemoteProtocolError("persistent failure")
 
             def __exit__(self, *args):
                 return False
@@ -2328,10 +2340,45 @@ class TestAnthropicWebSearchBackend:
         original_sleep = time.sleep
         time.sleep = lambda _: None
         try:
-            with pytest.raises(httpx.RemoteProtocolError):
+            with pytest.raises(transport.RemoteProtocolError):
                 backend.search("test query", max_results=5)
         finally:
             time.sleep = original_sleep
+
+    def test_search_retries_when_only_httpx2_is_installed(self, monkeypatch):
+        """anthropic 2.x streams over httpx2 and does not install httpx,
+        so the transient errors must not depend on importing httpx: a
+        dropped stream is retried with httpx unavailable."""
+        httpx2 = pytest.importorskip("httpx2")
+        monkeypatch.setitem(sys.modules, "httpx", None)  # import httpx fails
+        attempts = {"count": 0}
+
+        class MockResponse:
+            def model_dump(self):
+                return {"content": []}
+
+        class MockStreamCM:
+            def __enter__(self):
+                attempts["count"] += 1
+                if attempts["count"] < 2:
+                    raise httpx2.RemoteProtocolError("peer closed connection")
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def get_final_message(self):
+                return MockResponse()
+
+        class MockClient:
+            class messages:  # noqa: N801 - mimics client.messages
+                @staticmethod
+                def stream(**kwargs):
+                    return MockStreamCM()
+
+        monkeypatch.setattr("time.sleep", lambda _: None)
+        AnthropicWebSearchBackend(client=MockClient()).search("q", max_results=5)
+        assert attempts["count"] == 2
 
     def test_search_warns_when_submit_results_not_called(self, capsys):
         """PR #28: silent-fallback warning when Claude responds but

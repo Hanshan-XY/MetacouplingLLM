@@ -31,6 +31,19 @@ file. The format is loosely based on
   system "Spillover System (candidate, not confirmed)". A name after a
   dash ("Sending System — Brazil") is still not read as a scope. Six new
   tests (suite 2,343).
+- **A dropped Anthropic web-search stream is retried with anthropic
+  2.x.** The retry's transient errors were anthropic's
+  `APIConnectionError` and httpx's `ReadError` and
+  `RemoteProtocolError`, imported together. anthropic 2.x streams over
+  httpx2, whose errors are other classes, and does not install httpx:
+  where httpx was missing, the import failed and the retry caught only
+  `OSError`; where it was present, httpx2's errors were not among the
+  transient ones. They are now the SDK's connection error plus the read
+  and protocol errors of whichever of httpx2 and httpx imports. CI's
+  Python 3.11–3.13 jobs, which no longer get httpx, failed the two retry
+  tests that imported it; they now raise the installed SDK's transport
+  error, and a new test retries a dropped stream with httpx unavailable
+  (suite 2,344).
 
 ## [0.3.0] — 2026-11-18
 
