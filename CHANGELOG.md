@@ -7,6 +7,31 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+### Fixed
+
+- **A system heading that gives an evidence status after a dash opens
+  its own system.** gpt-6.1-sol sometimes heads a spillover system
+  "**Spillover System — candidate, not confirmed: Malaysia**" or
+  "**Spillover System — provisional**: Malaysia’s palm oil production
+  landscapes". A word after a dash opened a scope only when it was
+  "adjacent" or "distant" (#169), so such a heading was read as a line
+  of the system above it: the spillover system's subsystem lines
+  overwrote that system's fields, and its country took that system's
+  role. In 5 of 10 repeated runs of the Indonesian palm oil query, the
+  printed report showed Malaysia's subsystems and geographic scope under
+  Japan, the European Union or the United States; in 3 of them the
+  validation block warned that Malaysia was placed only in the
+  telecoupling section, and in 1 the map drew Malaysia as a receiving
+  country although the map-data extraction had named it a spillover
+  country. A dash may now also introduce an evidence-status word
+  (candidate, provisional, potential, possible, plausible, probable,
+  likely, proposed, hypothetical, hypothesized, tentative, unconfirmed,
+  speculative or suspected). The status is kept as written, as
+  "(candidate)" in parentheses already was, so the report labels the
+  system "Spillover System (candidate, not confirmed)". A name after a
+  dash ("Sending System — Brazil") is still not read as a scope. Six new
+  tests (suite 2,343).
+
 ## [0.3.0] — 2026-11-18
 
 A feature release: countries can be adjacent at sea, every administrative
