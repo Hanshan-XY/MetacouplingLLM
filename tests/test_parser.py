@@ -1074,13 +1074,94 @@ class TestSystemScopeForms:
             {"role": "spillover", "name": "Vietnam"},
         ]
 
-    def test_only_adjacent_or_distant_opens_a_dash_scope(self):
-        """After a dash, a scope starts with "adjacent" or "distant", so
-        a name after a dash is not read as a scope."""
+    def test_a_name_after_a_dash_is_not_a_scope(self):
+        """After a dash, a scope starts with "adjacent", "distant" or an
+        evidence-status word, so a name after a dash is not read as a
+        scope."""
         from metacouplingllm.llm.parser import _parse_systems
 
         assert _parse_systems("**Sending System — Thailand**: rice exporter") == []
         assert _parse_systems("- Sending System — Thailand: rice exporter") == []
+
+
+class TestEvidenceStatusAfterDash:
+    """A system heading may give the system's evidence status after a
+    dash, with the colon inside the bold or after it, as gpt-6.1-sol
+    wrote in repeated palm oil runs (2026-12-11/12).  Each such heading
+    opens its own system, so the system before it keeps its fields; the
+    status is kept as written, as in parentheses."""
+
+    _BEFORE = (
+        "**Receiving System (distant)**: Japan\n"
+        "- **Human subsystem**: Japanese consumers.\n\n"
+    )
+    _AFTER = "\n- **Human subsystem**: Malaysian growers.\n"
+    _JAPAN = {
+        "role": "receiving",
+        "system_scope": "distant",
+        "name": "Japan",
+        "human_subsystem": "Japanese consumers.",
+    }
+
+    @pytest.mark.parametrize(
+        "heading, name, status",
+        [
+            (
+                "**Spillover System — candidate, not confirmed: Malaysia**",
+                "Malaysia",
+                "candidate, not confirmed",
+            ),
+            (
+                "**Spillover System — provisional**: Malaysia’s palm oil"
+                " production landscapes",
+                "Malaysia’s palm oil production landscapes",
+                "provisional",
+            ),
+            (
+                "**Spillover System — Candidate: Malaysia’s competing"
+                " export-producing landscapes**",
+                "Malaysia’s competing export-producing landscapes",
+                "candidate",
+            ),
+            (
+                "**Spillover System – potential**: Malaysia",
+                "Malaysia",
+                "potential",
+            ),
+        ],
+        ids=["colon-inside-bold", "colon-after-bold", "capitalised", "en-dash"],
+    )
+    def test_heading_opens_its_own_system(self, heading, name, status):
+        from metacouplingllm.llm.parser import _parse_systems
+
+        assert _parse_systems(self._BEFORE + heading + self._AFTER) == [
+            self._JAPAN,
+            {
+                "role": "spillover",
+                "system_scope": status,
+                "name": name,
+                "human_subsystem": "Malaysian growers.",
+            },
+        ]
+
+    def test_flat_bullet(self):
+        from metacouplingllm.llm.parser import _parse_systems
+
+        assert _parse_systems(
+            "- Receiving System (distant): Japan\n"
+            "- Spillover System — candidate: Malaysia"
+        ) == [
+            {"role": "receiving", "name": "Japan", "system_scope": "distant"},
+            {"role": "spillover", "name": "Malaysia", "system_scope": "candidate"},
+        ]
+
+    def test_report_labels_the_status(self):
+        from metacouplingllm.output.formatter import AnalysisFormatter
+
+        label = AnalysisFormatter._format_system_label(
+            {"role": "spillover", "system_scope": "candidate, not confirmed"}
+        )
+        assert label == "Spillover System (candidate, not confirmed)"
 
 
 class TestScopeQualifiers:

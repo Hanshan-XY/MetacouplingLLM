@@ -7,6 +7,44 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+### Fixed
+
+- **A system heading that gives an evidence status after a dash opens
+  its own system.** gpt-6.1-sol sometimes heads a spillover system
+  "**Spillover System — candidate, not confirmed: Malaysia**" or
+  "**Spillover System — provisional**: Malaysia’s palm oil production
+  landscapes". A word after a dash opened a scope only when it was
+  "adjacent" or "distant" (#169), so such a heading was read as a line
+  of the system above it: the spillover system's subsystem lines
+  overwrote that system's fields, and its country took that system's
+  role. In 5 of 10 repeated runs of the Indonesian palm oil query, the
+  printed report showed Malaysia's subsystems and geographic scope under
+  Japan, the European Union or the United States; in 3 of them the
+  validation block warned that Malaysia was placed only in the
+  telecoupling section, and in 1 the map drew Malaysia as a receiving
+  country although the map-data extraction had named it a spillover
+  country. A dash may now also introduce an evidence-status word
+  (candidate, provisional, potential, possible, plausible, probable,
+  likely, proposed, hypothetical, hypothesized, tentative, unconfirmed,
+  speculative or suspected). The status is kept as written, as
+  "(candidate)" in parentheses already was, so the report labels the
+  system "Spillover System (candidate, not confirmed)". A name after a
+  dash ("Sending System — Brazil") is still not read as a scope. Six new
+  tests (suite 2,343).
+- **A dropped Anthropic web-search stream is retried with anthropic
+  2.x.** The retry's transient errors were anthropic's
+  `APIConnectionError` and httpx's `ReadError` and
+  `RemoteProtocolError`, imported together. anthropic 2.x streams over
+  httpx2, whose errors are other classes, and does not install httpx:
+  where httpx was missing, the import failed and the retry caught only
+  `OSError`; where it was present, httpx2's errors were not among the
+  transient ones. They are now the SDK's connection error plus the read
+  and protocol errors of whichever of httpx2 and httpx imports. CI's
+  Python 3.11–3.13 jobs, which no longer get httpx, failed the two retry
+  tests that imported it; they now raise the installed SDK's transport
+  error, and a new test retries a dropped stream with httpx unavailable
+  (suite 2,344).
+
 ## [0.3.0] — 2026-11-18
 
 A feature release: countries can be adjacent at sea, every administrative

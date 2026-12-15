@@ -635,21 +635,38 @@ _SYSTEM_SUBFIELD_ALIASES: dict[str, str] = {
 }
 
 
+# Words for a system's evidence status that may follow a dash in a system
+# heading, as in "**Spillover System — candidate, not confirmed: Malaysia**"
+# or "**Spillover System — provisional**: Malaysia".
+_EVIDENCE_STATUS_WORDS = (
+    r"candidate|provisional|potential|possible|plausible|probable|likely|"
+    r"proposed|hypothetical|hypothesi[sz]ed|tentative|unconfirmed|"
+    r"speculative|suspected"
+)
+
+
 def _parse_systems(text: str) -> list[dict[str, str]]:
     """Parse a systems-identification block into system-entry dicts.
 
     A system's scope follows its role in parentheses ("Sending System
     (distant)") or after a dash ("Sending System — distant"; em dash,
     en dash or hyphen).  A dash scope must start with "adjacent" or
-    "distant".  In either form a qualifier that says more than that
-    word ("distant coal importer") gives its leading word as the scope
-    and is kept whole as ``system_scope_qualifier``
+    "distant", or with a word for the system's evidence status
+    ("Spillover System — candidate, not confirmed: Malaysia"), so that
+    a name after a dash ("Sending System — Brazil") is not read as a
+    scope.  In either form a qualifier that says more than "adjacent"
+    or "distant" ("distant coal importer") gives that word as the scope
+    and is kept whole as ``system_scope_qualifier``; any other
+    qualifier is kept as written, as in parentheses
     (``_system_scope_fields``).  A label's colon may follow the bold
     ("**Focal System**: Michigan") or sit inside it ("**Focal System:**
     Michigan"), in a system heading and in the lines under it.
     """
     role_label = r"(Focal|Adjacent|Sending|Receiving|Spillover)\s*(?:System)?"
-    dash_scope = r"\s*[-—–]\s*((?:adjacent|distant)\b[^:*]*?)"
+    dash_scope = (
+        r"\s*[-—–]\s*((?:adjacent|distant|" + _EVIDENCE_STATUS_WORDS
+        + r")\b[^:*]*?)"
+    )
     system_heading_re = re.compile(
         r"(?:#{1,6}\s*)?\*{0,2}\s*"
         + role_label

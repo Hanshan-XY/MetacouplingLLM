@@ -698,20 +698,32 @@ class AnthropicWebSearchBackend:
         # structurally correct -- failures observed in the live
         # avocado trace were transient.  Try up to 3 times with
         # exponential backoff (2s, 4s) before propagating.
+        import importlib as _importlib
         import time as _time
         _import_failed = False
+        # The SDK's connection error, and the read and protocol errors
+        # of its HTTP transport: httpx2 for anthropic 2.x, httpx before.
+        # Each is taken if it imports, since an install may have only
+        # one transport (anthropic 2.x does not install httpx).
+        _transient: list[type[Exception]] = []
         try:
             import anthropic as _anthropic
-            import httpx as _httpx
-            _transient_exc_types: tuple[type[Exception], ...] = (
-                _anthropic.APIConnectionError,
-                _httpx.ReadError,
-                _httpx.RemoteProtocolError,
-            )
+            _transient.append(_anthropic.APIConnectionError)
         except Exception:
-            # Defensive: if anthropic/httpx imports fail at runtime
-            # for some test stub reason, fall back to catching any
-            # IOError-style exception so retries still run.
+            pass
+        for _transport_name in ("httpx2", "httpx"):
+            try:
+                _transport = _importlib.import_module(_transport_name)
+                _transient.extend(
+                    (_transport.ReadError, _transport.RemoteProtocolError)
+                )
+            except Exception:
+                continue
+        _transient_exc_types: tuple[type[Exception], ...] = tuple(_transient)
+        if not _transient_exc_types:
+            # Defensive: if no import succeeds at runtime for some test
+            # stub reason, fall back to catching any IOError-style
+            # exception so retries still run.
             _transient_exc_types = (OSError,)
             _import_failed = True
 
