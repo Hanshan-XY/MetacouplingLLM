@@ -7,6 +7,20 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+### Added
+
+- **Ten repeated runs of the palm oil analysis, and the script behind
+  the paper's Section 4.4.**
+  `runs/indonesia_palm_oil_stability_2026-12-11_gpt-6.1-sol_max_lenient/`
+  holds ten repeats of the run the paper describes, made with the same
+  query, model, effort and settings on 0.3.0 (`run_one.py`), each with
+  its full trace and a record of the model that served every response;
+  the runs' analyses re-parsed with this release's parser (`reparse.py`,
+  no model calls); and `stability_tables.py`, which computes every number
+  in Section 4.4, Fig. 3 and Supplementary Tables S1–S4 from them,
+  comparing specific causes, effects and agents with the local
+  bge-base-en-v1.5 embedding model. Its output is `stability_tables.md`.
+
 ### Fixed
 
 - **A system heading that gives an evidence status after a dash opens
