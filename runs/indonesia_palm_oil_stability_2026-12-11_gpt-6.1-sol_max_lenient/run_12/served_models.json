@@ -1,0 +1,5714 @@
+[
+ {
+  "call": "responses.create",
+  "requested": "gpt-6.1-sol",
+  "served": "gpt-6.1-sol",
+  "status": "queued",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044567.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044570.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044573.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044577.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044580.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044583.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044586.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044589.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044592.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044595.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044598.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044602.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044605.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044608.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044611.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044614.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044617.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044620.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044623.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044626.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044630.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044633.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044636.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044639.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044642.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044645.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044648.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044651.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044654.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044658.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044661.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044664.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044667.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044670.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044673.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044676.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044679.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044682.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044686.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044689.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044692.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044695.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044698.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044701.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044704.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044707.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044711.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044714.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044717.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044720.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044723.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044726.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044729.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044732.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044735.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044739.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044742.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044745.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044748.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044751.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044754.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044757.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044760.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044764.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044767.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044770.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044773.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044776.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044779.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044783.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044786.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044789.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044792.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044795.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044798.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044801.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044804.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044807.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044811.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044814.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044817.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044820.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044823.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044826.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044829.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044832.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044835.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044838.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044842.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044845.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044848.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044851.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044854.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044857.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044860.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044863.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044867.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044870.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044873.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044876.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044879.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044882.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044885.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044888.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044891.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044895.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044898.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044901.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044904.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044907.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044910.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044913.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044916.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044919.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044923.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044926.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044929.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044932.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044935.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044938.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044941.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044944.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044948.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044951.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044954.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044957.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044960.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044963.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044966.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044969.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044972.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044976.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044979.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044982.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044985.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044988.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044991.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044994.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797044997.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045001.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045004.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045007.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045010.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045013.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045016.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045019.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045022.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045025.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045029.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045032.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045035.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045038.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045041.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045044.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045047.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045050.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045054.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045057.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045060.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045063.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045066.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045069.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045072.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045075.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045078.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045082.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045085.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045088.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045091.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045094.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045097.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045100.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045103.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045106.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045110.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045113.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045116.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045119.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045122.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045125.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045128.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045131.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045134.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045138.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045141.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045144.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045147.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045150.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045153.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045156.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045159.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045162.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045166.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045169.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045172.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045175.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045178.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045181.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045184.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045187.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045191.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045194.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045197.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045200.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045203.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045206.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045209.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045212.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045216.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045219.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045222.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045225.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045228.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045231.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045234.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045237.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045240.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045244.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045247.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045250.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045253.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045256.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045259.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045262.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045265.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045269.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045272.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045275.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045278.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045281.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045284.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045287.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045290.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045293.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045296.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045300.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045303.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045306.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045309.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045312.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045315.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045318.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045321.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045325.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045328.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045331.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045334.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045337.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045340.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045343.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045346.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045349.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045353.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045356.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045359.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045362.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045365.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045368.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045371.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045374.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045378.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045381.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045384.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045387.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045390.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045393.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045396.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045399.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045402.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045406.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045409.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045412.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045415.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045418.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045421.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045424.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045427.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045430.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045434.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045437.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045440.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045443.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045446.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045449.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045452.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045455.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045458.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045462.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045465.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045468.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045471.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045474.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045477.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045480.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045483.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045486.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045490.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045493.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045496.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045499.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045502.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045505.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045508.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045511.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045514.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045518.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045521.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045524.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045527.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045530.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045533.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045536.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045539.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045543.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045546.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045549.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045552.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045555.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045558.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045561.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045564.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045568.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045571.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045574.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045577.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045580.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045583.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045586.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045589.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045593.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045596.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045599.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045602.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045605.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045608.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045611.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045614.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045617.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045621.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045624.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045627.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045630.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045633.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045636.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045639.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045642.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045646.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045649.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045652.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045655.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045658.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045661.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045664.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045667.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045670.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045674.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045677.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045680.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045683.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045686.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045689.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045692.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "completed",
+  "id": "resp_0f8f44863d0d030d006b1cb957d66487d1ab6fc06d4976ab49",
+  "t": 1797045696.4
+ },
+ {
+  "call": "responses.create",
+  "requested": "gpt-6.1-sol",
+  "served": "gpt-6.1-sol",
+  "status": "queued",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045696.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045699.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045703.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045706.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045709.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045712.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045715.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045718.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045721.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045724.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045727.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045731.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045734.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045737.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045740.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045743.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045746.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045749.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045752.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045756.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045759.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045762.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045765.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045768.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045771.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045774.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045777.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045780.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045784.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045787.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045790.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045793.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045796.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045799.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045802.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045805.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045809.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045812.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045815.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045818.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045821.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045824.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045827.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045830.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045833.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045837.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045840.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045843.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045846.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045849.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045852.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045855.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045858.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045862.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045865.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045868.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045871.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045874.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045877.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045880.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045883.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045887.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045890.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045893.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045896.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045899.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045902.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045905.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045908.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045911.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045915.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045918.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045921.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045924.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045927.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045930.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045933.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045936.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045940.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045943.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045946.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045949.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045952.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045955.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045958.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045961.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045964.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045968.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045971.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045974.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045977.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045980.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045983.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045986.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045989.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045992.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045996.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797045999.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046002.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046005.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046008.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046011.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046014.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046017.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046020.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046023.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046027.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046030.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046033.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046036.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046039.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046042.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046045.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "completed",
+  "id": "resp_05d9f608b78acc14006b1cbdc141cc87d1811f124c804eb23e",
+  "t": 1797046048.9
+ },
+ {
+  "call": "responses.create",
+  "requested": "gpt-6.1-sol",
+  "served": "gpt-6.1-sol",
+  "status": "queued",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046049.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046053.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046056.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046059.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046062.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046065.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046068.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046071.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046074.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046077.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046081.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046084.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046087.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046090.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046093.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046096.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046099.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046102.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046106.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046109.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046112.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046115.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046118.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046121.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046124.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046127.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046130.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046133.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046137.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046140.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046143.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046146.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046149.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046152.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046155.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046158.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046161.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046165.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046168.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046171.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046174.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046177.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046180.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046183.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046187.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046190.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046193.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046196.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046199.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046202.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046205.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046208.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046211.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046214.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046218.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046221.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046224.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046227.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046230.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046233.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046236.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046239.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046243.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046246.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046249.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046252.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046255.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046258.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046261.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046264.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046267.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046270.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046274.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046277.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046280.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046283.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046286.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046289.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046292.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046295.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046298.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046302.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046305.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046308.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046311.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046314.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046317.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046320.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046323.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046326.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046330.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046333.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046336.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046339.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046342.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046345.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046348.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046351.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046354.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046358.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046361.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046364.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046367.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046370.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046373.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046376.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046379.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046383.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046386.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046389.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046392.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046395.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046398.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046401.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046404.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046407.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046411.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046414.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046417.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046420.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046423.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046426.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046429.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046432.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046435.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046439.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046442.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046445.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046448.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046451.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046454.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046457.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046460.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046463.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046467.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046470.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046473.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046476.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046479.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046482.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046485.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046488.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046491.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046495.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046499.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046502.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046505.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046508.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046511.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046514.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046517.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046520.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046523.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046527.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046530.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046533.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046536.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046539.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046542.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046545.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046548.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046551.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046555.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046558.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046561.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046564.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046567.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046570.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046573.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046576.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046579.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046583.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046586.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046589.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046592.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046595.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046598.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046601.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046604.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046607.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046611.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046614.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046617.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046620.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046623.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046626.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "completed",
+  "id": "resp_0df346b65f119f54006b1cbf224eb487d19e9ada209ae240a8",
+  "t": 1797046629.8
+ },
+ {
+  "call": "responses.create",
+  "requested": "gpt-6.1-sol",
+  "served": "gpt-6.1-sol",
+  "status": "queued",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046633.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046636.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046639.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046642.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046645.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046648.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046651.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046655.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046658.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046661.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046664.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046667.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046670.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046673.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046676.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046679.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046683.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046686.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046689.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046692.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046695.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046698.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046701.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046704.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046707.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046711.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046714.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046717.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046720.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046723.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "completed",
+  "id": "resp_0f0f7167e4a9aeab006b1cc169965887d1a53d32272548fd10",
+  "t": 1797046726.7
+ },
+ {
+  "call": "responses.create",
+  "requested": "gpt-6.1-sol",
+  "served": "gpt-6.1-sol",
+  "status": "queued",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046829.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046832.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046835.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046839.0
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046842.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046845.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046848.3
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046851.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046854.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046857.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046860.8
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046863.9
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046867.1
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046870.2
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046873.4
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046876.5
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046879.6
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "in_progress",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046882.7
+ },
+ {
+  "call": "responses.retrieve",
+  "requested": null,
+  "served": "gpt-6.1-sol",
+  "status": "completed",
+  "id": "resp_0cbd3d34339463ff006b1cc22e0a3887d1831d9b1316293eff",
+  "t": 1797046885.9
+ }
+]

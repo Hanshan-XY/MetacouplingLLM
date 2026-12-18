@@ -1,0 +1,9 @@
+{
+ "wall_clock_s": 1815.6,
+ "llm_calls_captured": 3,
+ "total_tokens": 77352,
+ "map_present": true,
+ "served_models": [
+  "gpt-6.1-sol"
+ ]
+}
