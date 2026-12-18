@@ -164,6 +164,11 @@ def mean(xs) -> float:
     return statistics.mean(xs)
 
 
+def by_count(c: Counter) -> list[tuple[str, int]]:
+    """Most frequent first; ties by name, so the output does not depend on set order."""
+    return sorted(c.items(), key=lambda z: (-z[1], str(z[0])))
+
+
 # ---------------------------------------------------------------- main
 def main() -> None:
     reps = {r: parsed(HERE / "reparsed" / r) for r in RUNS}
@@ -215,7 +220,7 @@ def main() -> None:
         sig = json_block(HERE / r / "turn1" / "03_web_structured_signals.md")
         codes = {c for c in (x.get("country") for x in sig.get("receiving_systems") or []) if c}
         names = set(part[r]) | {iso for _, iso in part[r].values() if iso}
-        for c in codes:
+        for c in sorted(codes):
             web_rec += 1
             if c in names:
                 matched += 1
@@ -227,7 +232,7 @@ def main() -> None:
     for (p, lab), k in sorted(labels.items(), key=lambda z: (-z[1], z[0][0])):
         L.append(f"| {p} | {lab} | {k} | {'yes' if p in orig_part else ''} |")
     L += ["", "Candidate spillover systems (runs naming one in each place): "
-          + "; ".join(f"{k} ({v})" for k, v in spill.most_common())
+          + "; ".join(f"{k} ({v})" for k, v in by_count(spill))
           + (f"; not placed: {unplaced}" if unplaced else ""),
           "", "Validation notes: " + "; ".join(f"{k!r} ({v})" for k, v in notes.items()),
           "", f"Receiving systems in the web evidence (each counted once per run): {web_rec}; "
@@ -240,8 +245,8 @@ def main() -> None:
         fc = Counter(c for j in reps.values()
                      for c in {f.get("category") for f in (j.get(s) or {}).get("flows") or []} - {None})
         ac = Counter(c for j in reps.values() for c in categories(j, s, "agents"))
-        L.append(f"| {s} | " + ", ".join(f"{k} {v}" for k, v in fc.most_common()) + " | "
-                 + ", ".join(f"{k} {v}" for k, v in ac.most_common()) + " |")
+        L.append(f"| {s} | " + ", ".join(f"{k} {v}" for k, v in by_count(fc)) + " | "
+                 + ", ".join(f"{k} {v}" for k, v in by_count(ac)) + " |")
     mf = Counter()
     for j in reps.values():
         mf.update({(f.get("category"), f.get("source") or f.get("source_supranational"),

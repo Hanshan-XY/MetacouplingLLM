@@ -38,9 +38,9 @@ Receiving systems in the web evidence (each counted once per run): 54; named as 
 
 | Coupling type | Flow categories (runs) | Agent categories (runs) |
 |---|---|---|
-| intracoupling | capital 10, information 10, energy 10, matter 10, people 2 | firms / traders / corporations 10, individuals / households 10, organizations / NGOs 10, governments / policymakers 10, non-human agents 6 |
-| pericoupling | capital 10, matter 10 | firms / traders / corporations 10, individuals / households 10, governments / policymakers 10, organizations / NGOs 4 |
-| telecoupling | capital 10, information 10, matter 10, energy 2 | firms / traders / corporations 10, individuals / households 10, organizations / NGOs 10, governments / policymakers 10, non-human agents 2 |
+| intracoupling | capital 10, energy 10, information 10, matter 10, people 2 | firms / traders / corporations 10, governments / policymakers 10, individuals / households 10, organizations / NGOs 10, non-human agents 6 |
+| pericoupling | capital 10, matter 10 | firms / traders / corporations 10, governments / policymakers 10, individuals / households 10, organizations / NGOs 4 |
+| telecoupling | capital 10, information 10, matter 10, energy 2 | firms / traders / corporations 10, governments / policymakers 10, individuals / households 10, organizations / NGOs 10, non-human agents 2 |
 
 | Mapped flow (category, source, target, bidirectional) | Runs |
 |---|---|
