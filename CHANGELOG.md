@@ -7,6 +7,15 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+## [0.3.1] — 2026-12-18
+
+A patch release: a candidate spillover system under a heading such as
+"Spillover System — candidate: Malaysia" is parsed as its own system,
+the Anthropic web search retries a dropped stream with anthropic 2.x, and
+the repository holds ten repeated runs of the paper's palm oil analysis
+with the script behind its Section 4.4. No documented API changes, and the
+bundled data are those of 0.3.0.
+
 ### Added
 
 - **Ten repeated runs of the palm oil analysis, and the script behind
