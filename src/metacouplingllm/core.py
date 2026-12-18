@@ -834,7 +834,7 @@ class MetacouplingAssistant:
         # share a maritime boundary (country lookups only: the country hint,
         # the country validation and the country map).  Defaults match the
         # underlying lookup defaults.
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
         maritime_adjacency: bool = False,
         # PR #31: opt out of the dedicated abstract LLM call.  Defaults
@@ -2742,7 +2742,7 @@ class MetacouplingAssistant:
         focal_adm1: str,
         focal_country: str,
         *,
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
     ) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
         """Resolve mixed ADM1/country flow arrows for ADM1 maps.
@@ -4262,10 +4262,10 @@ class MetacouplingAssistant:
                 )
 
                 # Collect countries that should be highlighted as
-                # telecoupling on the map. Only focal + receiving
-                # belong here. Spillover countries (competitors,
-                # indirectly affected) render as grey (NA) to avoid
-                # visually conflating them with actual trade partners.
+                # partners on the map. Only focal + receiving belong
+                # here. Spillover countries (competitors, indirectly
+                # affected) get their own color (spillover_countries
+                # below), so they are not conflated with trade partners.
                 mentioned = (
                     {focal_code}
                     | set(receiving)
@@ -4447,6 +4447,13 @@ class MetacouplingAssistant:
                     de_facto_borders=self._de_facto_borders,
                     coupling_standard=self._coupling_standard,
                     maritime_adjacency=self._maritime_adjacency,
+                    # Spillover systems get their own color, never a
+                    # partner's (a country also named as a partner keeps
+                    # its partner color).
+                    spillover_countries={
+                        c for c in (md.get("spillover_countries") or [])
+                        if c and c not in mentioned
+                    },
                 )
                 self._last_map_type = "country"
                 return fig
@@ -5451,7 +5458,7 @@ class MetacouplingAssistant:
     def _validate_adm1_pericoupling(
         parsed: ParsedAnalysis,
         *,
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
     ) -> bool:
         """Try to validate at the ADM1 (subnational) level.
@@ -5629,7 +5636,7 @@ class MetacouplingAssistant:
         parsed: ParsedAnalysis,
         *,
         national_mode: bool = False,
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
         maritime_adjacency: bool = False,
     ) -> None:
@@ -5692,7 +5699,7 @@ class MetacouplingAssistant:
         parsed: ParsedAnalysis,
         *,
         national_mode: bool = False,
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
         maritime_adjacency: bool = False,
     ) -> None:

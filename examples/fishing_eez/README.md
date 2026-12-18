@@ -9,7 +9,9 @@ of its fishing example (Section 5.2).
 The catch data are Carlson et al.'s (2020) reconstruction of *who caught it,
 where*: for each EEZ, the catch of its own fleet and of every foreign nation. The
 package labels each of these flows with its country (ADM0) database, counting
-borders on land and at sea (`maritime_adjacency=True`):
+borders on land and at sea (`maritime_adjacency=True`) and assigning disputed areas
+to their de facto administrators (`de_facto_borders=True`; the package default is
+`False`):
 
 | Label | When | Indicator family |
 |------|------|------------------|
@@ -74,7 +76,16 @@ python 00_build_edge_table.py     # parse S4/S6/S8     -> data/fishing_edge_tabl
 python 01_build_region_map.py     # nation->region join -> data/eez_region.json
 python 02_compute_indicators.py   # package calls      -> outputs/classified_edges.csv, outputs/indicators_by_eez.csv
 python 03_analysis.py             # Tables 4 and 5, global figures, comparison with Carlson, temporal series
+python 04_sensitivity.py          # maritime adjacency on/off; partners below 1% / 5% dropped (Tables S6, S8)
+python 05_decades.py              # indicators by decade from the source tables (Table S7)
+python 06_supplementary_figures.py  # Figs. S1 (EEZ shares by region) and S2 (decades) -> figures/
 ```
+
+Steps 04-06 are the paper's sensitivity analyses (Supplementary Tables S6-S8 and
+Figs. S1-S2). Step 04 first checks that its maritime-on run reproduces
+`outputs/regional_indicators.csv`. Step 05 checks that the yearly flows it reads sum
+to the pinned edge table, and gives each year's flow the label of the pooled flow,
+so every period uses present-day country units and adjacency.
 
 ### Source tables and the offline path
 Step **00** and the optional temporal series in step 03 read three source tables
@@ -82,10 +93,11 @@ Step **00** and the optional temporal series in step 03 read three source tables
 material of Carlson et al. (2020), on the article page
 (https://doi.org/10.3390/su12114714). Put them in a `source/` folder next to these
 scripts, or set the `CARLSON2020_SUPPLEMENT` environment variable to the folder
-that holds them. Without them, `run_all.py` skips step 00 and steps 01-03 run
-entirely off the **pinned** inputs in `data/` (`fishing_edge_table.csv`,
-`sau_country_codes.csv`, `s16_country_region.json`), reproducing both tables;
-only the temporal series is skipped.
+that holds them. Without them, `run_all.py` skips steps 00 and 05, and steps
+01-04 and 06 run entirely off the **pinned** inputs in `data/` (`fishing_edge_table.csv`,
+`sau_country_codes.csv`, `s16_country_region.json`) and the committed
+`outputs/decade_regional.csv`, reproducing all the tables and figures; only the
+temporal series of step 03 is skipped.
 
 ## PACKAGE functionality vs USER-SUPPLIED analysis
 
@@ -93,8 +105,8 @@ The paper distinguishes the package's machinery from the user's domain analysis.
 In this bundle:
 
 - **PACKAGE** (`metacouplingllm`): `02_compute_indicators.py` makes three calls.
-  `build_adjacency(level="adm0", maritime_adjacency=True)` says which countries
-  border each other, on land or at sea; `classify_coupling(...)` labels each flow
+  `build_adjacency(level="adm0", maritime_adjacency=True, de_facto_borders=True)`
+  says which countries border each other, on land or at sea; `classify_coupling(...)` labels each flow
   of an EEZ I, P or T; `summarize_metacoupling(...)` computes every per-EEZ
   indicator (`F_I/F_P/F_T/F_total`, `IFS/PFS/TFS`, `MFE`, `IFCI/PFCI/TFCI`,
   `ENP_I/ENP_P/ENP_T`). **No classification or indicator is re-implemented here.**
@@ -239,3 +251,7 @@ the region of their location (Africa (West), Oceania, Asia).
 | `outputs/global_totals.csv` | global catch and shares, region coverage, distant-partner figures, agreement with Carlson's labels |
 | `outputs/carlson_comparison.csv` | flows and catch by Carlson's label and the database's |
 | `outputs/telecoupled_share_timeseries.csv` | optional annual telecoupled share |
+| `outputs/maritime_sensitivity.csv` | Table S6 — regional PFS, TFS, MFE and ENP_T with maritime adjacency on and off |
+| `outputs/decade_regional.csv` | Table S7 — regional TFS, MFE, TFCI, ENP_T and mean number of distant nations by decade |
+| `outputs/small_partner_sensitivity.csv` | Table S8 — regional PFCI, TFCI, ENP_P, ENP_T and mean number of distant nations, all partners vs partners below 1% / 5% dropped |
+| `figures/fig_s1_eez_shares.png`, `figures/fig_s2_decades.png` | Figs. S1 and S2 (written by step 06, not committed) |

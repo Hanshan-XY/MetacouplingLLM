@@ -11,9 +11,10 @@ OUTPUT : outputs/classified_edges.csv (every flow with the database's label and 
 This step is PACKAGE functionality.  We do NOT re-implement the classification or
 any indicator:
 
-  1. build_adjacency(level="adm0", maritime_adjacency=True) says which countries
-     border each other, on land or at sea (the bundled country database and its
-     maritime table);
+  1. build_adjacency(level="adm0", maritime_adjacency=True, de_facto_borders=True)
+     says which countries border each other, on land or at sea (the bundled country
+     database and its maritime table), with disputed areas assigned to their de
+     facto administrators;
   2. classify_coupling labels each flow of an EEZ: intracoupled (I) when the fleet
      belongs to the EEZ's own country, pericoupled (P) when the two countries
      border each other, telecoupled (T) otherwise;
@@ -83,7 +84,7 @@ def label_flows(edges: pd.DataFrame, codes: dict[str, list[str]]) -> pd.DataFram
     pairs = sorted({(a, b) for eez, b in zip(edges["focal_system_id"], edges["partner"])
                     for a in codes[eez] if b in known and b != a})
     adjacency = build_adjacency(pd.DataFrame(pairs, columns=["origin_id", "destination_id"]),
-                                level="adm0", maritime_adjacency=True)
+                                level="adm0", maritime_adjacency=True, de_facto_borders=True)
     hit = adjacency["adjacent"].fillna(0).eq(1)
     borders = {frozenset(p) for p in zip(adjacency.loc[hit, "origin_id"], adjacency.loc[hit, "destination_id"])}
 

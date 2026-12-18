@@ -113,7 +113,8 @@ the engine as a **byte-stable no-op** — i.e. applying Stages 3 and 4 again
 changes zero bytes. This is the day-to-day reproducibility check; CI runs the
 same property as a test (`tests/test_apply_overlays.py`).
 
-Expected counts (current; `de_facto_borders=True`, the default):
+Expected counts (current; the loaders' view with `de_facto_borders=True`; the
+default `False` gives the counts in §7):
 
 | count | value |
 |---|---|
@@ -199,7 +200,7 @@ produces.
 python -m pytest tests/ -q
 ```
 
-The suite (2,344 tests at the time of writing) includes: the expected-count assertions, the engine
+The suite (2,350 tests at the time of writing) includes: the expected-count assertions, the engine
 byte-stability guard, a fresh-build check that Stages 3–4 reproduce the
 shipped files, the check that the engine's inputs are exactly the reviewed
 files, loader behavior for
@@ -369,8 +370,8 @@ is_adm1_pericoupled("ROU008", "ROU039",
                     coupling_standard="stringent")            # water policy
 ```
 
-Two orthogonal toggles select the view: `de_facto_borders` (default `True`;
-`False` removes the 16 ADM1 / 3 ADM0 disputed-overlay pairs) and
+Two orthogonal toggles select the view: `de_facto_borders` (default `False`,
+which removes the 16 ADM1 / 3 ADM0 disputed-overlay pairs; `True` keeps them) and
 `coupling_standard` (`"lenient"`, the default, keeps every water border;
 `"moderate"` keeps water-only pairs only when a completed fixed crossing (road
 or rail bridge, causeway, dam-top road or tunnel) links the two units — a

@@ -109,16 +109,16 @@ class TestLookups:
         assert is_pericoupled("Brazil", "China", maritime_adjacency=True) is False
 
     def test_view_sizes(self):
-        assert len(_get_pairs()) == 326
-        assert len(_get_pairs(maritime_adjacency=True)) == 583
-        assert len(_get_pairs(de_facto_borders=False)) == 323
-        assert len(_get_pairs(de_facto_borders=False, maritime_adjacency=True)) == 578
+        assert len(_get_pairs(de_facto_borders=True)) == 326
+        assert len(_get_pairs(de_facto_borders=True, maritime_adjacency=True)) == 583
+        assert len(_get_pairs()) == 323  # the default: no de-facto overlay
+        assert len(_get_pairs(maritime_adjacency=True)) == 578
 
     def test_strict_view_drops_pairs_through_disputed_waters(self):
-        assert is_pericoupled("ARG", "GBR", maritime_adjacency=True) is True
         assert is_pericoupled(
-            "ARG", "GBR", de_facto_borders=False, maritime_adjacency=True,
-        ) is False
+            "ARG", "GBR", de_facto_borders=True, maritime_adjacency=True,
+        ) is True
+        assert is_pericoupled("ARG", "GBR", maritime_adjacency=True) is False
 
     def test_coupling_standard_governs_rivers_not_seas(self):
         # Guyana and Suriname: a river border with no fixed crossing, and

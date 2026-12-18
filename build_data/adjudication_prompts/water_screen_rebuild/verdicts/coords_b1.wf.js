@@ -1,0 +1,20 @@
+export const meta = {
+  name: 'bridge-coords-b1',
+  description: 'Coordinate lookup for 9 named crossings (deterministic polygon test follows in code)',
+  phases: [ { title: 'Coords' } ],
+}
+const SCHEMA = { type:'object', additionalProperties:false,
+  required:['lat','lon','confidence','source'],
+  properties:{ lat:{type:'number'}, lon:{type:'number'},
+    confidence:{type:'string', enum:['low','medium','high']}, source:{type:'string'} } }
+function prompt(p) {
+  return 'Find the precise coordinates (WGS84 decimal degrees) of this fixed crossing: ' + p.crossing +
+    ' -- the crossing between ' + p.name_a + ' (' + p.iso_a + ') and ' + p.name_b + ' (' + p.iso_b + '). ' +
+    'Use OSM, Wikipedia, Wikidata, official sources. Return the mid-span or structure location, not a nearby town. ' +
+    'If you cannot locate it precisely, give your best estimate with confidence=low and say so in source.'
+}
+const ITEMS = [{"pair": "DOM004<->HTI002", "name_a": "Dajabon", "iso_a": "DOM", "name_b": "Centre", "iso_b": "HTI", "crossing": "Puente del Río Libón (Libón River Bridge) at Villa Anacaona, Restauración municipality, Dajabón province, DR — carries the Carretera Internacional across the Libón River, marked as the point where the"}, {"pair": "AZE007<->IRN009", "name_a": "Astara", "iso_a": "AZE", "name_b": "Gilan", "iso_b": "IRN", "crossing": "Astarachay Bridge (new Astara–Astara road/pedestrian bridge), connecting Astara, Azerbaijan (Astara district, AZE007) and Astara, Gilan Province, Iran (IRN009) across the Astara River (Astarachay)"}, {"pair": "BRA007<->BRA013", "name_a": "Distrito Federal", "iso_a": "BRA", "name_b": "Minas Gerais", "iso_b": "BRA", "crossing": "DF-285 highway bridge over the Rio Preto (locally \"Ponte do Rio Preto\"), at approx. -16.0377, -47.3105 — lands in Distrito Federal (Brasília side, Paranoá/PAD-DF rural area) on the west bank and in Mi"}, {"pair": "PRT006<->PRT011", "name_a": "Castelo Branco", "iso_a": "PRT", "name_b": "Leiria", "iso_b": "PRT", "crossing": "Barragem do Cabril crown road (dam-top road), carrying Estrada Nacional 2 (EN2) — Portugal's longest national road — across the crest of the Cabril arch dam on the Zêzere River / Albufeira do Cabril"}, {"pair": "KEN006<->KEN022", "name_a": "Embu", "iso_a": "KEN", "name_b": "Machakos", "iso_b": "KEN", "crossing": "Masinga Dam crest (dam-top road), on the Tana River / Masinga Reservoir, ~100 km NE of Nairobi. The 2,200 m-long embankment dam physically straddles the Embu–Machakos county line, with the KenGen/TARD"}, {"pair": "HRV007<->SVN010", "name_a": "Krapina-zagorje", "iso_a": "HRV", "name_b": "Savinjska", "iso_b": "SVN", "crossing": "Miljana Border Bridge (Croatian: Granični most Miljana), crossing the Sutla/Sotla River between Zagorska Sela (Krapina-Zagorje County, Croatia) and Podčetrtek (Savinjska statistical region, Slovenia)."}, {"pair": "NLD011<->NLD012", "name_a": "Zeeland", "iso_a": "NLD", "name_b": "Zuid-holland", "iso_b": "NLD", "crossing": "Grevelingendam (carries the N59 road), with its associated bridge over the navigation lock (Flakkeese Spuisluis) partway along it — lands at Schouwen-Duiveland (Zeeland, NLD011) on the south side and "}, {"pair": "UGA091<->UGA095", "name_a": "Nebbi", "iso_a": "UGA", "name_b": "Nwoya", "iso_b": "UGA", "crossing": "Pakwach Bridge (a.k.a. the Albert Nile Bridge), a permanent road bridge built in the 1960s carrying the Gulu–Arua highway (the Karuma–Olwiyo–Pakwach–Nebbi–Arua Road) across the Albert Nile at Pakwach "}, {"pair": "KEN042<->UGA018", "name_a": "Trans Nzoia", "iso_a": "KEN", "name_b": "Bukwo", "iso_b": "UGA", "crossing": "Suam Bridge, carrying the Kitale–Suam Road (Route B14) over the Suam River at Suam town — lands in Endebess sub-county, Trans Nzoia County, Kenya (KEN042) on one bank and Bukwo District, Uganda (UGA01"}]
+const out = await parallel(ITEMS.map(p => () =>
+  agent(prompt(p), { label:'C:'+p.pair, phase:'Coords', schema:SCHEMA, model:'sonnet' })
+    .then(v => ({ pair:p.pair, coords:v }))))
+return { n: out.filter(Boolean).length, results: out.filter(Boolean) }

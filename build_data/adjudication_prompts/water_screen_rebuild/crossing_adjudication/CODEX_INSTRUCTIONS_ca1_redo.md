@@ -1,0 +1,17 @@
+# ca1 research pass (additional file) - instructions for Codex
+
+Same drill as `CODEX_INSTRUCTIONS_ca1.md`. Input `ca1_research_input_redo.jsonl`: **7 pairs**, one JSON object
+per line (`id`, `prompt`, `response_schema`, `batch`) -- answer each line's `prompt` with fresh web research and cite
+what you actually used.
+
+**Research each pair fresh.** No prompt discloses a prior classification - do not assume one exists. Work from the
+prompts and the web only: do not open any other file in this folder or the repository.
+
+RUBRIC: (1) A fixed crossing = a road or rail bridge, causeway, culverted public road, dam-top road, or tunnel that is structurally complete and open to traffic, lying in BOTH units (crossing the water on the shared limit, not on a reach inside one unit). Ferries, fords and footbridges never count; under-construction and proposed structures never count; a completed bridge on a politically closed border DOES count (the flag is structural). On very wide lakes and sea-like reservoirs a 'no' is expected; on small streams a numbered road that crosses the stream on the unit line is a crossing even if OpenStreetMap maps no bridge way there. Dam-top roads count and are easy to miss on reservoirs. (2) Prefer official/authoritative geography (boundary treaties, IBS studies, national mapping agencies, UN/OCHA maps, established encyclopedic sources). An OSM-only absence proves nothing: OSM and the World Bank polygons are independently digitized datasets. (3) Default to has_fixed_crossing=no when uncertain, and say so in `reason`.
+
+Output `ca1_research_results_redo.jsonl`, in this directory: exactly one JSON object per input id, echoing `id`
+unchanged plus every `response_schema` field: has_fixed_crossing ("yes" or "no" -- never "unknown"), structure,
+location (road/rail + approx lat,lon, **each with at least three decimal places (about 100 m)** -- REQUIRED for a
+"yes", it is tested against the border geometry), in_both_units, open_to_traffic, confidence ("high"|"medium"|"low"),
+reason, sources. Booleans must be real JSON booleans; enum values exactly as written; `reason` <= 120 words, non-empty;
+`sources` >= 1 URL. Default to "no" when uncertain and say so in `reason`.

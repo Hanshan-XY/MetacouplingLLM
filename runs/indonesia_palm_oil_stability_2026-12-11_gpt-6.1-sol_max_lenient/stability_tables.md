@@ -2,7 +2,7 @@
 
 Written by stability_tables.py from the ten runs (run_01, run_03, run_05, run_07, run_08, run_10, run_11, run_12, run_13, run_14), re-parsed in reparsed/, and the Section 4.2 run (../indonesia_palm_oil_2026-11-16_gpt-6.1-sol_max_lenient_full-extraction). Among the repeats, means are over the 45 pairs of runs; against Section 4.2, over the 10 pairs that include it.
 
-## Evidence retrieval (Table S2 Panel A; Fig. 3a)
+## Evidence retrieval (Table S3 Panel A; Fig. 3a)
 
 | Evidence | Per run | Distinct across runs | Mean Jaccard similarity |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Written by stability_tables.py from the ten runs (run_01, run_03, run_05, run_07
 | Web pages | 25 | 94 | 0.25 |
 | Web domains | 16–20 | 40 | 0.55 |
 
-## Systems (Table S2 Panel A; Fig. 3a)
+## Systems (Table S3 Panel A; Fig. 3a)
 
 Focal system (country, mode): IDN, national (10)
 
@@ -34,7 +34,7 @@ Validation notes: 'LLM classification is consistent with the coupling database.'
 
 Receiving systems in the web evidence (each counted once per run): 54; named as partners in the same run: 52; not named: [('run_11', 'JPN'), ('run_11', 'USA')]
 
-## Flow categories, agent categories and mapped flows (Table S2 Panels B and C)
+## Flow categories, agent categories and mapped flows (Table S3 Panels B and C)
 
 | Coupling type | Flow categories (runs) | Agent categories (runs) |
 |---|---|---|
@@ -70,7 +70,7 @@ Receiving systems in the web evidence (each counted once per run): 54; named as 
 | matter, IDN → CHE | 2 |
 | matter, IDN → JPN | 2 |
 
-## Agreement with Section 4.2 and among the repeats (Table S1; Fig. 3b)
+## Agreement with Section 4.2 and among the repeats (Table S2; Fig. 3b)
 
 Partner sets: vs. Section 4.2 0.70 (range 0.56–1.00); among repeats 0.66 (range 0.44–1.00).
 
@@ -86,7 +86,7 @@ Partner sets: vs. Section 4.2 0.70 (range 0.56–1.00); among repeats 0.66 (rang
 | telecoupling | effects | 0.82 | 0.91 | 43 | 46 | 12 / 104 |
 | telecoupling | agents | 0.96 | 0.93 | 66 | 65 | 5 / 47 |
 
-## Mean match rate among the repeats by cosine similarity threshold (Table S4)
+## Mean match rate among the repeats by cosine similarity threshold (Table S5)
 
 | Coupling type | Component | 0.75 | 0.80 | 0.85 |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@ Partner sets: vs. Section 4.2 0.70 (range 0.56–1.00); among repeats 0.66 (rang
 | telecoupling | effects | 72 | 46 | 23 |
 | telecoupling | agents | 81 | 65 | 39 |
 
-## Recurrence of analytical points, clusters at similarity 0.80 (Table S3; Fig. 3c)
+## Recurrence of analytical points, clusters at similarity 0.80 (Table S4; Fig. 3c)
 
 | Coupling type | Component | Points | 1–2 runs | 3–7 runs | 8–10 runs |
 |---|---|---|---|---|---|
@@ -115,7 +115,7 @@ Partner sets: vs. Section 4.2 0.70 (range 0.56–1.00); among repeats 0.66 (rang
 | telecoupling | agents | 15 | 11 | 2 | 2 |
 | all | all | 211 | 153 | 42 | 16 |
 
-Points made in eight or more runs (or, where there is none, the most frequent), with the item closest to the rest of its cluster (Table S3 Panel B):
+Points made in eight or more runs (or, where there is none, the most frequent), with the item closest to the rest of its cluster (Table S4 Panel B):
 
 | Coupling type | Component | Runs | Representative item |
 |---|---|---|---|

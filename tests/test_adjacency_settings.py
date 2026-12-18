@@ -239,7 +239,7 @@ class TestDefaultSettingsLeavePromptUnchanged:
     def test_builder_defaults_are_the_lookup_defaults(self, description):
         default = PromptBuilder(max_examples=2)
         explicit = PromptBuilder(
-            max_examples=2, de_facto_borders=True, coupling_standard="lenient",
+            max_examples=2, de_facto_borders=False, coupling_standard="lenient",
         )
         assert default.build_system_prompt(
             research_context=description,

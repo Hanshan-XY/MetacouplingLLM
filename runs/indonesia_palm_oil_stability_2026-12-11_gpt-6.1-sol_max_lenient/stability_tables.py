@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Run-to-run variability of the palm oil analysis: every number in Section 4.4,
-Fig. 3 and Supplementary Tables S1-S4 of the paper, from the saved runs.
+Fig. 3 and Supplementary Tables S2-S5 of the paper, from the saved runs.
 
 Reads, for each run in RUNS:
   <run>/turn1/01_web_results_raw.md      the 25 web sources the model returned
@@ -184,18 +184,18 @@ def main() -> None:
         f"the {n} pairs that include it.",
     ]
 
-    # -- evidence retrieval (Table S2 Panel A; Fig. 3a; Section 4.4)
+    # -- evidence retrieval (Table S3 Panel A; Fig. 3a; Section 4.4)
     P = {r: passages(r) for r in RUNS}
     U = {r: {norm_url(u) for u in web_urls(r)} for r in RUNS}
     D = {r: {domain(u) for u in web_urls(r)} for r in RUNS}
-    L += ["", "## Evidence retrieval (Table S2 Panel A; Fig. 3a)", "",
+    L += ["", "## Evidence retrieval (Table S3 Panel A; Fig. 3a)", "",
           "| Evidence | Per run | Distinct across runs | Mean Jaccard similarity |", "|---|---|---|---|"]
     for name, sets in (("Literature passages", P), ("Web pages", U), ("Web domains", D)):
         per = sorted({len(s) for s in sets.values()})
         L.append(f"| {name} | {'–'.join(map(str, (per[0], per[-1]))) if len(per) > 1 else per[0]} | "
                  f"{len(set().union(*sets.values()))} | {mean(jaccard(sets[a], sets[b]) for a, b in pairs):.2f} |")
 
-    # -- systems (Table S2 Panel A; Fig. 3a)
+    # -- systems (Table S3 Panel A; Fig. 3a)
     focal = Counter(f"{(j.get('map_data') or {}).get('focal_country')}, "
                     f"{(j.get('country_pericoupling_info') or {}).get('mode')}" for j in reps.values())
     part = {r: partners(j) for r, j in reps.items()}
@@ -226,7 +226,7 @@ def main() -> None:
                 matched += 1
             else:
                 unmatched.append((r, c))
-    L += ["", "## Systems (Table S2 Panel A; Fig. 3a)", "",
+    L += ["", "## Systems (Table S3 Panel A; Fig. 3a)", "",
           "Focal system (country, mode): " + "; ".join(f"{k} ({v})" for k, v in focal.items()), "",
           "| Partner | Label | Runs | In Section 4.2 |", "|---|---|---|---|"]
     for (p, lab), k in sorted(labels.items(), key=lambda z: (-z[1], z[0][0])):
@@ -238,8 +238,8 @@ def main() -> None:
           "", f"Receiving systems in the web evidence (each counted once per run): {web_rec}; "
           f"named as partners in the same run: {matched}; not named: {unmatched}"]
 
-    # -- flow and agent categories, mapped flows (Table S2 Panels B and C)
-    L += ["", "## Flow categories, agent categories and mapped flows (Table S2 Panels B and C)", "",
+    # -- flow and agent categories, mapped flows (Table S3 Panels B and C)
+    L += ["", "## Flow categories, agent categories and mapped flows (Table S3 Panels B and C)", "",
           "| Coupling type | Flow categories (runs) | Agent categories (runs) |", "|---|---|---|"]
     for s in SECTIONS:
         fc = Counter(c for j in reps.values()
@@ -275,11 +275,11 @@ def main() -> None:
               if len(group(section, kind, "orig")) and len(group(section, kind, r))]
         return mean(vs), mean(among)
 
-    # -- agreement (Table S1; Fig. 3b)
+    # -- agreement (Table S2; Fig. 3b)
     ps = {r: set(part[r]) for r in RUNS}
     pv = [jaccard(set(orig_part), ps[r]) for r in RUNS]
     pa = [jaccard(ps[a], ps[b]) for a, b in pairs]
-    L += ["", "## Agreement with Section 4.2 and among the repeats (Table S1; Fig. 3b)", "",
+    L += ["", "## Agreement with Section 4.2 and among the repeats (Table S2; Fig. 3b)", "",
           f"Partner sets: vs. Section 4.2 {mean(pv):.2f} (range {min(pv):.2f}–{max(pv):.2f}); "
           f"among repeats {mean(pa):.2f} (range {min(pa):.2f}–{max(pa):.2f}).", "",
           f"| Coupling type | Component | Jaccard vs. 4.2 | Jaccard among | Match rate vs. 4.2 (%) | "
@@ -292,16 +292,16 @@ def main() -> None:
             L.append(f"| {s} | {kind} | {jv:.2f} | {ja:.2f} | {100 * mv:.0f} | {100 * ma:.0f} | "
                      f"{len(group(s, kind, 'orig'))} / {len(group(s, kind))} |")
 
-    # -- thresholds (Table S4)
-    L += ["", "## Mean match rate among the repeats by cosine similarity threshold (Table S4)", "",
+    # -- thresholds (Table S5)
+    L += ["", "## Mean match rate among the repeats by cosine similarity threshold (Table S5)", "",
           "| Coupling type | Component | " + " | ".join(f"{t:.2f}" for t in THRESHOLDS) + " |",
           "|---|---|" + "---|" * len(THRESHOLDS)]
     for s in SECTIONS:
         for kind in KINDS:
             L.append(f"| {s} | {kind} | " + " | ".join(f"{100 * rates(s, kind, t)[1]:.0f}" for t in THRESHOLDS) + " |")
 
-    # -- recurrence (Table S3; Fig. 3c)
-    L += ["", f"## Recurrence of analytical points, clusters at similarity {PRIMARY:.2f} (Table S3; Fig. 3c)", "",
+    # -- recurrence (Table S4; Fig. 3c)
+    L += ["", f"## Recurrence of analytical points, clusters at similarity {PRIMARY:.2f} (Table S4; Fig. 3c)", "",
           "| Coupling type | Component | Points | 1–2 runs | 3–7 runs | 8–10 runs |", "|---|---|---|---|---|---|"]
     tops = []
     tot = Counter()
@@ -321,7 +321,7 @@ def main() -> None:
                 tops.append((s, kind, k, rep_items[central]["text"]))
     L.append(f"| all | all | {tot['points']} | {tot['1-2']} | {tot['3-7']} | {tot['8-10']} |")
     L += ["", "Points made in eight or more runs (or, where there is none, the most frequent), with the "
-          "item closest to the rest of its cluster (Table S3 Panel B):", "",
+          "item closest to the rest of its cluster (Table S4 Panel B):", "",
           "| Coupling type | Component | Runs | Representative item |", "|---|---|---|---|"]
     L += [f"| {s} | {kind} | {k} | {t.replace('|', '/')} |" for s, kind, k, t in tops]
 

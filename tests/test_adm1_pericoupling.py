@@ -1381,17 +1381,26 @@ class TestIsoCodeCoverage:
 class TestDeFactoBordersAdm1:
     """The de_facto_borders toggle for disputed-territory pairs (ADM1)."""
 
-    def test_overlay_pairs_present_by_default(self):
+    def test_overlay_pairs_present_in_the_de_facto_view(self):
         from metacouplingllm.knowledge.adm1_pericoupling import (
             is_adm1_pericoupled,
         )
         # Province-level de-facto pairs across disputed tracts: Arunachal Pradesh
         # <-> Tibet; Northern <-> Quneitra (Golan); Guelmim-Oued Noun <->
         # Tiris-Zemmour (Western Sahara); Haa <-> Tibet (Doklam).
-        assert is_adm1_pericoupled("IND003", "CHN029") is True
-        assert is_adm1_pericoupled("ISR004", "SYR012") is True
-        assert is_adm1_pericoupled("MAR005", "MRT012") is True
-        assert is_adm1_pericoupled("BTN005", "CHN029") is True
+        for a, b in [("IND003", "CHN029"), ("ISR004", "SYR012"),
+                     ("MAR005", "MRT012"), ("BTN005", "CHN029")]:
+            assert is_adm1_pericoupled(a, b, de_facto_borders=True) is True
+
+    def test_default_is_the_world_bank_standard_view(self):
+        from metacouplingllm.knowledge.adm1_pericoupling import (
+            get_cross_border_neighbors,
+            is_adm1_pericoupled,
+        )
+        assert is_adm1_pericoupled("IND003", "CHN029") is False
+        assert get_cross_border_neighbors("ISR004") == get_cross_border_neighbors(
+            "ISR004", de_facto_borders=False
+        )
 
     def test_overlay_pairs_are_cross_country(self):
         from metacouplingllm.knowledge.adm1_pericoupling import (
@@ -1407,7 +1416,7 @@ class TestDeFactoBordersAdm1:
         )
         for a, b in [("IND003", "CHN029"), ("ISR004", "SYR012"),
                      ("MAR005", "MRT012"), ("BTN005", "CHN029")]:
-            assert is_adm1_pericoupled(a, b) is True
+            assert is_adm1_pericoupled(a, b, de_facto_borders=True) is True
             assert is_adm1_pericoupled(a, b, de_facto_borders=False) is False
 
     def test_overlay_pairs_across_abyei_and_latrun(self):
@@ -1419,7 +1428,7 @@ class TestDeFactoBordersAdm1:
         )
         for a, b in [("ISR003", "PSE013"), ("SDN012", "SSD010"),
                      ("SDN013", "SSD010")]:
-            assert is_adm1_pericoupled(a, b) is True
+            assert is_adm1_pericoupled(a, b, de_facto_borders=True) is True
             assert is_adm1_pericoupled(a, b, de_facto_borders=False) is False
 
     def test_disputed_territory_without_wb_province_is_adm0_only(self):
@@ -1465,14 +1474,14 @@ class TestDeFactoBordersAdm1:
             get_cross_border_neighbors,
         )
         # ISR004 (Northern) gains exactly its Golan-tract neighbours under de-facto.
-        defacto = get_cross_border_neighbors("ISR004")
+        defacto = get_cross_border_neighbors("ISR004", de_facto_borders=True)
         strict = get_cross_border_neighbors("ISR004", de_facto_borders=False)
         assert defacto - strict == {"SYR012", "SYR006", "LBN004"}
         # PAK005 has NO ADM1 overlay neighbour (CHN/PAK is ADM0-only), so the
         # de-facto and strict views are identical for it.
-        assert get_cross_border_neighbors("PAK005") == get_cross_border_neighbors(
-            "PAK005", de_facto_borders=False
-        )
+        assert get_cross_border_neighbors(
+            "PAK005", de_facto_borders=True,
+        ) == get_cross_border_neighbors("PAK005", de_facto_borders=False)
 
 
 class TestCouplingStandardAdm1:

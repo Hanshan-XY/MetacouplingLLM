@@ -3,7 +3,7 @@
 Ten repeats of the analysis the paper describes in Section 4.2
 (`../indonesia_palm_oil_2026-11-16_gpt-6.1-sol_max_lenient_full-extraction/`), and
 the script that computes the numbers in Section 4.4, Fig. 3 and Supplementary
-Tables S1–S4 from them.
+Tables S2–S5 from them.
 
 ## The runs
 
@@ -22,7 +22,7 @@ runs 01, 03, 05, 07, 08 and 10 on 11 December 2026 and runs 11–14 on 12 Decemb
 | `run_XX/served_models.json` | Every OpenAI response: the model requested and the model that answered, with times |
 | `run_XX/summary.json` | Wall-clock time, tokens and the models that answered |
 | `reparsed/run_XX/turn1/06_parsed_analysis.md` | The run's analysis parsed again by the 0.3.1 parser (`reparse.py`, no model calls) |
-| `stability_tables.py` | Computes every number in Section 4.4, Fig. 3 and Tables S1–S4 |
+| `stability_tables.py` | Computes every number in Section 4.4, Fig. 3 and Tables S2–S5 |
 | `stability_tables.md` | Its output |
 
 The 0.3.1 parser keeps a candidate spillover system under a heading such as
@@ -45,14 +45,14 @@ dependency of the package), which fastembed downloads on first use. It writes
 
 | Section of `stability_tables.md` | Paper |
 |---|---|
-| Evidence retrieval | Section 4.4; Fig. 3a; Table S2 Panel A |
-| Systems | Section 4.4; Fig. 3a; Table S2 Panel A |
-| Flow categories, agent categories and mapped flows | Table S2 Panels B and C |
-| Agreement with Section 4.2 and among the repeats | Section 4.4; Fig. 3b; Table S1 |
-| Mean match rate by cosine similarity threshold | Section 4.4; Table S4 |
-| Recurrence of analytical points | Section 4.4; Fig. 3c; Table S3 |
+| Evidence retrieval | Section 4.4; Fig. 3a; Table S3 Panel A |
+| Systems | Section 4.4; Fig. 3a; Table S3 Panel A |
+| Flow categories, agent categories and mapped flows | Table S3 Panels B and C |
+| Agreement with Section 4.2 and among the repeats | Section 4.4; Fig. 3b; Table S2 |
+| Mean match rate by cosine similarity threshold | Section 4.4; Table S5 |
+| Recurrence of analytical points | Section 4.4; Fig. 3c; Table S4 |
 
-Table S3 Panel B summarises, in shorter words, the representative item the script
+Table S4 Panel B summarises, in shorter words, the representative item the script
 lists for each point.
 
 To re-parse the runs, check out v0.3.0 and v0.3.1 side by side and run, from this

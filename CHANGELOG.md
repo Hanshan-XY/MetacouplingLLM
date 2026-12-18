@@ -7,6 +7,56 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+### Changed
+
+- **`de_facto_borders` defaults to `False`.** Every adjacency lookup, the
+  prompt hint, the validation block, `build_adjacency`, the maps and
+  `MetacouplingAssistant` now use the World Bank's standard boundaries
+  unless `de_facto_borders=True` asks for the disputed-territory overlay,
+  so that default results do not depend on an assignment of disputed
+  areas. The default views hold 323 / 318 / 304 country pairs (lenient /
+  moderate / stringent; 578 / 575 / 562 with maritime adjacency, whose
+  three pairs that meet only through the waters of disputed areas need the
+  overlay) and 8,446 / 8,010 / 7,622 ADM1 pairs; with the overlay they are
+  326 / 321 / 307, 583 / 580 / 567 and 8,462 / 8,026 / 7,638, as before.
+  The shipped data files are unchanged. The fishing example and the palm
+  oil run script pass `de_facto_borders=True` explicitly, so their results
+  are unchanged. The docs give the new default and both sets of counts.
+- **The country map names the focal system and its partners, colours
+  spillover systems, and keeps a bloc's arrows apart from a non-member's.**
+  The legend reads "Focal system", "Pericoupled systems", "Telecoupled
+  systems", "Spillover systems" (only when the map has one) and "Not in the
+  analysis" (was "NA"); the ADM1 map's legend reads "Focal region",
+  "Pericoupled regions", "Telecoupled regions" and "Not in the analysis".
+  `plot_analysis_map(..., spillover_countries=...)` colours those countries
+  light lavender (`CouplingColors.spillover`) unless they are the focal
+  country or a partner, and the automatic map passes the map-data
+  extraction's spillover countries, which it used to leave grey. When a
+  bloc's arrow anchor lies near a non-member partner's (the European Union's
+  next to Switzerland's), the bloc's arrows end at the member country
+  nearest the bloc's centre that is far enough away. Four new tests.
+
+### Added
+
+- **The fishing example's sensitivity analyses** (paper Supplementary
+  Tables S6–S8 and Figs. S1–S2): `04_sensitivity.py` compares maritime
+  adjacency on and off and recomputes the concentration indicators without
+  the fishing nations that hold less than 1% or 5% of an EEZ's catch of a
+  coupling type; `05_decades.py` computes the indicators by decade from
+  Carlson et al.'s yearly tables (checked to sum to the pinned edge table);
+  `06_supplementary_figures.py` draws the figures. Their outputs are in
+  `examples/fishing_eez/outputs/`.
+- **The adjudication prompts** of the adjacency database
+  (`build_data/adjudication_prompts/`, paper Supplementary Note S2): the
+  research instructions, the exact research prompts and the judgment
+  workflows of every campaign, with an index.
+
+### Documentation
+
+- The literature corpus is described as assembled from Web of Science and
+  Scopus searches (MANUAL §9). The repeated palm oil runs' README and
+  tables refer to the paper's renumbered Supplementary Tables S2–S5.
+
 ## [0.3.1] — 2026-12-18
 
 A patch release: a candidate spillover system under a heading such as

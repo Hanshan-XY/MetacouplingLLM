@@ -74,9 +74,13 @@ Every pipeline step appears in **execution order**, and each row shows the edge 
 | **S3** + water borders between non-touching units | 8,438 → 8,464 | 798 → 824 | +26 edges with their water rows (`adds_edge`; 23 river / 3 lake; 7 with a fixed crossing; tier A), nominated by the corridor census (§8) and adjudicated |
 | **S4** + land-gap borders (four *discovered* by the S1 tolerance-band audit, §2.4/§4; one after the corridor census, §8) | 8,464 → 8,469 | 824 → 824 | +4 genuine sub-tolerance land borders (Egypt–Libya 0.4 m … a domestic Anguilla pair) and Samukh↔Yevlakh, whose World Bank polygons meet only at a point (a land and reservoir border of about 15 km; maintainer map ruling 2026-09-27); no water rows |
 | **S4** − denylist of reviewed non-adjacent contacts | 8,469 → 8,462 | 824 → 824 | `data/denylist_pairs.csv`, 7 contacts found in the water adjudication not to be borders (register `docs/FUTURE_EDGE_AUDITS.md` #7, #8, #11–#14, #16): Grand Gedeh↔Rivercess (a quadripoint stretched into a 1.12 km cardinal-leg connector, a World Bank shape signature) and Apure↔Amazonas (a 2.35 km mid-river seam contradicted by Amazonas' territorial-division law), maintainer decisions 2026-07-18; the Kasba Lake four-corners point CAN003↔CAN006, a point contact on the Lake Edward boundary COD009↔UGA102 and a diagonal non-adjacency in Lake Victoria TZA016↔UGA040, whose World Bank arcs are stable across tolerances and which rest on the maintainer's official-map check (2026-07-25); and, on the same basis, Franche-Comté↔Bern FRA011↔CHE006, a 0.82 km contact on the Doubs at Biaufond that official maps show as a corner where the two units come close without meeting (2026-09-29); and La Paz↔Callao BOL004↔PER007, a 62 km contact inside Lake Titicaca with a World Bank polygon named Callao whose largest part is a mislabelled fragment of the Puno region, ruled not adjacent by the maintainer (2026-10-04, `ua1`) |
-| **shipped (lenient, default)** | **8,462** | 824 | 3,374 regions, 196 countries — every edge kept |
+| **shipped (lenient, the default standard)** | **8,462** | 824 | 3,374 regions, 196 countries — every edge kept |
 | moderate | **8,026** | −436 | 8,462 − 436 water-only pairs with no fixed crossing |
 | stringent | **7,638** | −824 | 8,462 − all 824 water-only pairs |
+
+These are the views with `de_facto_borders=True`. The loaders' default,
+`de_facto_borders=False`, drops the 16 S2 overlay edges: 8,446 lenient, 8,010
+moderate, 7,622 stringent.
 
 **What Stage 1 changed vs a naïve build (add/remove reasons):** removed 4
 fabricated cross-border edges (Salta↔Potosí, Braničevo↔Mehedinți, and the two
@@ -116,7 +120,8 @@ Lakes, Lake Malawi median, Lake Chad); ten of them ship today.
 
 **ADM0 = 326** shipped (323 native + 3 disputed; COD↔TZA and other lake-only
 country pairs are now native, no matrix patch), **321** moderate, **307**
-stringent. A country border is all-water when every ADM1 crossing between the two
+stringent; the default `de_facto_borders=False` drops the 3 disputed pairs
+(323 / 318 / 304). A country border is all-water when every ADM1 crossing between the two
 countries is water-only; 19 are, among them BEN↔NER (the Niger + Mékrou, Malanville
 bridge) and MWI↔TZA (the bridged Songwe plus the Lake Malawi/Nyasa segments), which
 stay in the moderate view with the other bridged roll-ups (14 in all), and GUY↔SUR (the
@@ -476,12 +481,12 @@ flanking units are recorded as non-adjacent even where they meet along the
 de-facto line of control (e.g. China–Pakistan across Gilgit-Baltistan;
 Israel–Syria across the Golan; Morocco–Mauritania across Western Sahara).
 
-**Default = de-facto view.** Because metacoupling concerns connection, the
-shipped data treats disputed land as part of its de-facto administrator. The
+**Default = WB standard view; de-facto view on request.** The shipped data
+files treat disputed land as part of its de-facto administrator. The
 overlay is **derived from geometry at build time** by `derive_disputed_overlay()`
 and ships (all 19 rows) in `data/disputed_overlay_pairs.csv`; the runtime loaders
-accept `de_facto_borders` (default `True`) and, with `False`, subtract the
-overlay to reproduce the WB standard-layer adjacency.
+accept `de_facto_borders` (default `False`), which subtracts the overlay to
+reproduce the WB standard-layer adjacency; with `True` they keep it.
 
 **Administrators.** The NDLSA layer carries **no**
 administering-country field — `SOVEREIGN` is null for all 24 tracts and
@@ -682,7 +687,9 @@ pairs 326 → **321** (the hydro-water rows' GUF↔SUR roll-up — the Maroni
 system, ferry only — joins COD↔TZA, CAF↔COD, NGA↔TCD across Lake Chad,
 and the roll-up GUY↔SUR — the ferry-only Corentyne — as moderate-view
 subtractions; the 14 bridged roll-ups, BEN↔NER and MWI↔TZA among them, move only
-stringent; the stringent view ships at **307**).
+stringent; the stringent view ships at **307**). These are the views with
+`de_facto_borders=True`; under the default `False`, which drops the disputed
+overlay, ADM1 edges fall 8,446 → 8,010 and ADM0 pairs 323 → 318 (304 stringent).
 
 **Adjudication design.** Every water-only verdict on record — the 824 shipped
 rows and every rejected candidate in the audit record — was set by one design
@@ -1432,7 +1439,8 @@ and per-pair sources of the June run: `BRIDGE_CLASSIFICATION_METHODOLOGY.md`; th
   Great Lakes crossings — Michigan and New York — and the five later
   additions ALB011↔ALB017, IRL002↔IRL024, LVA001↔LVA096, NLD011↔NLD012, SLV003↔SLV004), and
   `stringent` keeps none.
-  `lenient` therefore equals the shipped base adjacency (8,462 edges).
+  `lenient` therefore equals the shipped base adjacency (8,462 edges, or 8,446
+  under the default `de_facto_borders=False`).
 
 ## 9. Name resolution (lookup layer)
 
@@ -1708,7 +1716,7 @@ alike:
    Western Sahara to Morocco.
 5. A pair that exists only through a disputed tract's waters is marked
    `disputed_only`, and the loaders drop it from the strict view
-   (`de_facto_borders=False`), as they drop the land overlay. There are three:
+   (`de_facto_borders=False`, the default), as they drop the land overlay. There are three:
    Argentina–United Kingdom (the waters of the Falkland Islands and South
    Georgia), Maldives–United Kingdom (the Chagos Archipelago) and
    Mauritania–Morocco (Western Sahara).
@@ -1718,17 +1726,19 @@ alike:
 194 ADM0 units, each with the types of the lines and areas that join it, the
 summed length Marine Regions records for the lines between the two
 countries' own territories (0 for the 18 pairs joined only through a shared
-area) and the `disputed_only` flag. 130 of the pairs are also land pairs; the
-other 257 are what the toggle adds. Country pairs in each view:
+area) and the `disputed_only` flag. In the default view, which drops the three
+`disputed_only` pairs, 129 of the other 384 are also land pairs and the toggle
+adds 255; with `de_facto_borders=True`, 130 of the 387 are also land pairs and
+it adds the other 257. Country pairs in each view:
 
 | view | land | land or sea |
 |---|---|---|
-| `lenient` (default) | 326 | 583 |
-| `moderate` | 321 | 580 |
-| `stringent` | 307 | 567 |
-| `lenient`, `de_facto_borders=False` | 323 | 578 |
-| `moderate`, `de_facto_borders=False` | 318 | 575 |
-| `stringent`, `de_facto_borders=False` | 304 | 562 |
+| `lenient` (default) | 323 | 578 |
+| `moderate` | 318 | 575 |
+| `stringent` | 304 | 562 |
+| `lenient`, `de_facto_borders=True` | 326 | 583 |
+| `moderate`, `de_facto_borders=True` | 321 | 580 |
+| `stringent`, `de_facto_borders=True` | 307 | 567 |
 
 `coupling_standard` governs only the land table's water-only borders and
 never removes a sea pair: Guyana and Suriname, and French Guiana and

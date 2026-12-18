@@ -60,7 +60,7 @@ def build_adjacency(
     origin_col: str = "origin_id",
     destination_col: str = "destination_id",
     flag_col: str = "adjacent",
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
 ) -> "pd.DataFrame":

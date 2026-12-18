@@ -143,7 +143,7 @@ turn it off.
 - National (ADM0) and subnational (ADM1) adjacency databases
   (`lookup_pericoupling`, `is_pericoupled`, `get_pericoupled_neighbors`,
   `lookup_adm1_pericoupling`, ...) with two policy options:
-  `de_facto_borders` (disputed areas; default `True`) and `coupling_standard`
+  `de_facto_borders` (disputed areas; default `False`) and `coupling_standard`
   (water-only borders: `"stringent"`, `"moderate"` or `"lenient"` (default)),
   also accepted by the map functions and by `MetacouplingAssistant` for its
   prompt hint, validation and automatic map
