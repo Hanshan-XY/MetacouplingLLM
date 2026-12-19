@@ -7,6 +7,19 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+## [0.3.2] — 2026-12-18
+
+A patch release that changes one default: `de_facto_borders` is now
+`False`, so adjacency lookups, the prompt hint, the validation block and
+the maps follow the World Bank's standard boundaries unless
+`de_facto_borders=True` asks for the disputed-territory overlay. Code that
+relied on the overlay without asking for it should now pass
+`de_facto_borders=True`. The country map's legend names the focal system
+and its partners and colours spillover systems, the fishing example gains
+its sensitivity analyses, and the repository holds the adjudication
+prompts of the adjacency database. The bundled data files are those of
+0.3.1; only the text of `PROVENANCE.md` changed.
+
 ### Changed
 
 - **`de_facto_borders` defaults to `False`.** Every adjacency lookup, the
