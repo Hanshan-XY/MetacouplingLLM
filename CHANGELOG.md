@@ -7,6 +7,13 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+### Changed
+
+- **The maps' legends no longer list the grey background.** The country
+  and ADM1 maps drop the "Not in the analysis" entry; countries and
+  regions outside the analysis keep their grey color, and the legend keys
+  only the coupling categories, the disputed areas and the flows.
+
 ## [0.3.2] — 2026-12-18
 
 A patch release that changes one default: `de_facto_borders` is now
