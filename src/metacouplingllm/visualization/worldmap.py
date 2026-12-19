@@ -1108,11 +1108,6 @@ def _render_map(
         )
     legend_items += [
         mpatches.Patch(
-            facecolor=colors.na,
-            edgecolor="black",
-            label="Not in the analysis",
-        ),
-        mpatches.Patch(
             facecolor=colors.disputed,
             edgecolor=colors.disputed_outline,
             hatch=colors.disputed_hatch * 2,

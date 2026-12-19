@@ -808,6 +808,15 @@ class TestPlotFocalAdm1Map:
         axes = fig.get_axes()
         assert len(axes) > 0
 
+    def test_legend_has_no_background_entry(self):
+        from metacouplingllm.visualization.adm1_map import plot_focal_adm1_map
+
+        fig = plot_focal_adm1_map("AFG001", shapefile=_WB_ADM1_GPKG)
+        labels = [t.get_text() for t in fig.get_axes()[0].get_legend().get_texts()]
+        assert labels[:4] == ["Focal region", "Pericoupled regions",
+                              "Telecoupled regions", "Disputed / Indeterminate"]
+        assert "Not in the analysis" not in labels
+
     def test_custom_title(self):
         from metacouplingllm.visualization.adm1_map import plot_focal_adm1_map
 

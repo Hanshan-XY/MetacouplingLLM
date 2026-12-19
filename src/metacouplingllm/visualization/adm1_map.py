@@ -660,11 +660,6 @@ def _render_adm1_map(
             label="Telecoupled regions",
         ),
         mpatches.Patch(
-            facecolor=colors.na,
-            edgecolor="black",
-            label="Not in the analysis",
-        ),
-        mpatches.Patch(
             facecolor=colors.disputed,
             edgecolor=colors.disputed_outline,
             hatch=colors.disputed_hatch * 2,

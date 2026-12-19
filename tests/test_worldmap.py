@@ -1418,8 +1418,8 @@ class TestMapLegendSpilloverAndBlocAnchor:
     def test_legend_names_the_focal_system_and_the_partners(self, monkeypatch):
         _, labels, title = self._render(monkeypatch, {"MYS"})
         assert labels[:5] == ["Focal system", "Pericoupled systems", "Telecoupled systems",
-                              "Spillover systems", "Not in the analysis"]
-        assert "NA" not in labels
+                              "Spillover systems", "Disputed / Indeterminate"]
+        assert "NA" not in labels and "Not in the analysis" not in labels
         assert title == ""
 
     def test_spillover_systems_have_their_own_class(self, monkeypatch):

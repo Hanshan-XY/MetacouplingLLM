@@ -1621,13 +1621,13 @@ pip install "metacouplingllm[viz]"
 | Green (`#4CAF50`) | **Pericoupled systems** — Geographically adjacent countries |
 | Light blue (`#ADD8E6`) | **Telecoupled systems** — Geographically distant countries |
 | Light lavender (`#D9C7EA`) | **Spillover systems** — Spillover countries that are neither the focal country nor a partner; in the legend only when the map has one |
-| Grey (`#D3D3D3`) | **Not in the analysis** — Countries not colored by the database/analysis |
+| Grey (`#D3D3D3`) | Countries outside the analysis — the background color, not in the legend |
 | Hatched grey (`#BFBFBF`, `///`) | **Disputed / Indeterminate** — World Bank disputed or indeterminate territories, overlaid on every map |
 
 The bold names are the country map's legend labels. ADM1 maps use the same
-colors with the labels **Focal region**, **Pericoupled regions**,
-**Telecoupled regions** and **Not in the analysis**, and have no spillover
-color.
+colors with the labels **Focal region**, **Pericoupled regions** and
+**Telecoupled regions**, and have no spillover color. Neither legend lists
+the grey background.
 
 On **database-only** maps every country in the adjacency database is
 colored (all non-adjacent countries show as telecoupled). On
