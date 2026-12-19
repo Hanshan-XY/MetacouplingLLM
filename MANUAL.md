@@ -452,8 +452,9 @@ advisor = MetacouplingAssistant(
     recommend_papers=False,    # Auto-append literature recommendations
     max_recommendations=5,     # Number of papers to recommend
     rag_top_k=8,               # passages retrieved per query
-    de_facto_borders=True,     # Adjacency (hint, validation, map): fold disputed
-                               #   land into its de-facto administrator (vs strict WB)
+    de_facto_borders=False,    # Adjacency (hint, validation, map): strict WB
+                               #   standard layer; True folds disputed land into
+                               #   its de-facto administrator
     coupling_standard="lenient",   # "stringent"/"moderate"/"lenient" — how
                                #   water-only borders count as adjacency
     maritime_adjacency=False,  # Countries only: also count countries whose
@@ -475,9 +476,10 @@ that cross-checks the LLM's coupling claims, and the automatic map
 lookup functions: `coupling_standard="stringent"` drops every water-only border
 (so a river-only neighbour validates as *telecoupled* rather than
 *pericoupled*), `"moderate"` keeps one only where a fixed crossing links the
-two units, and `de_facto_borders=False` uses the strict World Bank standard
-layer instead of the de-facto view. Defaults (`True` / `"lenient"`: every
-border counts, land or water) match the database defaults; see §8 for the full
+two units, and `de_facto_borders=True` uses the de-facto view instead of the
+strict World Bank standard layer. Defaults (`False` / `"lenient"`: the
+standard layer, every border counting, land or water) match the database
+defaults; see §8 for the full
 semantics. Because the hint and the validation block use the same settings,
 they agree on adjacency: Ohio and Ontario, for example, meet only across Lake
 Erie, which has no fixed crossing, so with the default both list Ontario as a
@@ -1106,16 +1108,18 @@ print(result.parsed.evidence_coverage_note)
 The package includes a curated country-pair database with 326 adjacent
 pairs (the `lenient` view with `de_facto_borders=True`: 323 pairs that touch
 in the World Bank standard layer plus 3 de-facto pairs across disputed
-land); under the default adjacency settings (`de_facto_borders=True`,
-`coupling_standard="lenient"`) all **326** are exposed as pericoupled
-(geographically adjacent) — the moderate standard drops 5 water-only pairs
-with no fixed crossing, leaving 321, and the stringent standard leaves 307.
+land); under the default adjacency settings (`de_facto_borders=False`,
+`coupling_standard="lenient"`) the **323** standard-layer pairs are
+exposed as pericoupled (geographically adjacent) — the moderate standard
+drops 5 water-only pairs with no fixed crossing, leaving 318, and the
+stringent standard leaves 304 (321 and 307 with `de_facto_borders=True`).
 All other pairs are telecoupled (geographically distant). Based on
 current ISO 3166-1 alpha-3 country codes (World Bank Official
 Boundaries, 2026-05-14 release; see `data/PROVENANCE.md`). A second,
 subnational database connects 3,374 first-level administrative (ADM1)
-regions in 196 countries through border pairs (with `de_facto_borders=True`:
-8,462 under `lenient`, 8,026 under `moderate`, 7,638 under `stringent`);
+regions in 196 countries through border pairs (8,446 under `lenient`, 8,010
+under `moderate`, 7,622 under `stringent`; with `de_facto_borders=True`,
+8,462, 8,026 and 7,638);
 regions are identified by World Bank codes such as `MEX014`. An optional
 maritime layer adds, for countries only, the 387 country pairs whose waters
 share a maritime boundary (*Maritime adjacency*, below).
@@ -1219,7 +1223,7 @@ print(is_pericoupled("Atlantis", "USA"))   # None  (unknown)
 # Get all pericoupled neighbors of a country
 neighbors = get_pericoupled_neighbors("China")
 print(neighbors)
-# {'RUS', 'IND', 'PAK', 'MNG', 'MMR', 'LAO', 'VNM', 'PRK', 'KAZ', ...}
+# {'RUS', 'IND', 'MNG', 'MMR', 'LAO', 'VNM', 'PRK', 'KAZ', ...}
 
 neighbors = get_pericoupled_neighbors("MEX")
 print(neighbors)
@@ -1231,11 +1235,12 @@ print(neighbors)
 The country-level and the ADM1 lookup functions accept two orthogonal
 toggles (defaults shown):
 
-- **`de_facto_borders=True`** — fold each disputed tract, whole, into the
-  administrator that Natural Earth (v5.1.2) records for the largest part of
-  it (so China–Pakistan, Israel–Syria and Morocco–Mauritania are adjacent);
-  this represents de-facto connectivity and takes no position on
-  sovereignty; pass `False` for the strict WB standard-layer view.
+- **`de_facto_borders=False`** — the strict WB standard-layer view, which
+  leaves each disputed tract out; pass `True` to fold each disputed tract,
+  whole, into the administrator that Natural Earth (v5.1.2) records for the
+  largest part of it (so China–Pakistan, Israel–Syria and Morocco–Mauritania
+  are adjacent); this represents de-facto connectivity and takes no position
+  on sovereignty.
 - **`coupling_standard="lenient"`** — for pairs that share **only** a
   river/lake border, `lenient` keeps all, so every administrative border
   counts; `moderate` keeps a pair only if a completed fixed crossing links
@@ -1335,8 +1340,12 @@ The country-level functions take a third toggle, **`maritime_adjacency`**
 (default `False`). With `True`, two countries are also adjacent when their
 waters share a maritime boundary in the Maritime Boundaries Geodatabase of
 the Flanders Marine Institute (Marine Regions, version 12, 2023,
-https://doi.org/10.14284/632; CC BY 4.0): 387 country pairs, 257 of them not
-adjacent on land, so the default country view grows from 326 to 583 pairs.
+https://doi.org/10.14284/632; CC BY 4.0): 387 country pairs. In the default
+view (`de_facto_borders=False`), which leaves out the three that exist only
+through a disputed tract's waters (below), 255 of the other 384 are not
+adjacent on land, so the country view grows from 323 to 578 pairs; with
+`de_facto_borders=True`, all 387 count, 257 of them not adjacent on land,
+and it grows from 326 to 583.
 The default is `False` because most metacoupling studies define adjacency on
 land; turn it on for flows that cross the sea, such as fish caught in another
 country's waters.
@@ -1372,9 +1381,9 @@ is_pericoupled("France", "United Kingdom", maritime_adjacency=True)  # True
 get_pericoupled_neighbors("Japan")                           # set()
 get_pericoupled_neighbors("Japan", maritime_adjacency=True)  # {'CHN', 'KOR', 'MNP', 'PHL', 'RUS'}
 # Argentina <-> United Kingdom meet only in the waters of the Falkland Islands
-# and South Georgia, which the strict view leaves out:
-is_pericoupled("ARG", "GBR", maritime_adjacency=True)                          # True
-is_pericoupled("ARG", "GBR", de_facto_borders=False, maritime_adjacency=True)  # False
+# and South Georgia, which the default (strict) view leaves out:
+is_pericoupled("ARG", "GBR", de_facto_borders=True, maritime_adjacency=True)  # True
+is_pericoupled("ARG", "GBR", maritime_adjacency=True)                         # False
 ```
 
 `MetacouplingAssistant(maritime_adjacency=True)` applies it to the
@@ -1504,7 +1513,7 @@ text.
 
 The package bundles a BibTeX database of 265 empirical telecoupling
 and metacoupling journal articles (2013–2026, filtered from a larger
-Web of Science collection).  Call `get_database_info()` for the live count if
+Web of Science and Scopus collection).  Call `get_database_info()` for the live count if
 the corpus drifts.  You can get relevant paper recommendations
 ranked by author keywords, title words, full-text relevance and citation
 count (see "How recommendations work").
@@ -1608,11 +1617,17 @@ pip install "metacouplingllm[viz]"
 
 | Color | Meaning |
 |---|---|
-| Yellow-green (`#D4E79E`) | **Intracoupling** — The focal country itself |
-| Green (`#4CAF50`) | **Pericoupling** — Geographically adjacent countries |
-| Light blue (`#ADD8E6`) | **Telecoupling** — Geographically distant countries |
-| Grey (`#D3D3D3`) | **N/A** — Countries not colored by the database/analysis |
+| Yellow-green (`#D4E79E`) | **Focal system** (intracoupling) — The focal country itself |
+| Green (`#4CAF50`) | **Pericoupled systems** — Geographically adjacent countries |
+| Light blue (`#ADD8E6`) | **Telecoupled systems** — Geographically distant countries |
+| Light lavender (`#D9C7EA`) | **Spillover systems** — Spillover countries that are neither the focal country nor a partner; in the legend only when the map has one |
+| Grey (`#D3D3D3`) | **Not in the analysis** — Countries not colored by the database/analysis |
 | Hatched grey (`#BFBFBF`, `///`) | **Disputed / Indeterminate** — World Bank disputed or indeterminate territories, overlaid on every map |
+
+The bold names are the country map's legend labels. ADM1 maps use the same
+colors with the labels **Focal region**, **Pericoupled regions**,
+**Telecoupled regions** and **Not in the analysis**, and have no spillover
+color.
 
 On **database-only** maps every country in the adjacency database is
 colored (all non-adjacent countries show as telecoupled). On
@@ -1622,7 +1637,9 @@ automatic maps, from web extraction) are colored, and everything else stays
 grey. The two routes differ in detail. The automatic map (`auto_map=True`,
 stored on `result.map`) colors the focal country (or focal ADM1 region), its
 partner countries and the validated receiving targets from web extraction;
-spillover countries stay grey (NA) by design. The focal country is the
+on a country map, the spillover countries its map-data extraction call finds
+get the spillover color unless they are the focal country or partners (an
+ADM1 map leaves them grey). The focal country is the
 analysis's own, the one the coupling database validation reads (§8), also
 when it receives the flows. The partners are the receiving countries its
 map-data extraction call finds plus the own country of every other system
@@ -1631,12 +1648,14 @@ is still drawn, with its flows. A direct `plot_analysis_map(result.parsed)` call
 every country that a text scan finds in the parsed systems, flows, coupling
 classification, cross-coupling interactions, research gaps, causes and
 effects (spillover systems included), and colors web-extraction targets only
-if you pass them as `extra_mentioned_countries=`. If the map-data
+if you pass them as `extra_mentioned_countries=`; countries passed as
+`spillover_countries=` get the spillover color unless they are colored
+already. If the map-data
 extraction fails or returns no focal country, `result.map` falls back to
 that same text scan.
 Map adjacency follows the adjacency settings of §8: the plot functions
 take `de_facto_borders` and `coupling_standard` as keyword arguments
-(defaults `True` / `"lenient"`), the two country map functions also
+(defaults `False` / `"lenient"`), the two country map functions also
 `maritime_adjacency` (default `False`), and the automatic map uses the
 assistant's settings (§5).
 
@@ -1933,7 +1952,7 @@ parameter except `llm_client` is optional.
 | `web_structured_max_targets` | `6` | Cap on web-extracted receiving and spillover targets (§14). |
 | `rag_min_score` | `None` | Minimum retrieval score; `None` applies a floor for the active backend (0.60 for embeddings, 0.01 for TF-IDF). |
 | `coupling_analysis` | `True` | `False` switches to RAG-only Q&A, which returns a `RAGResult` (§5). |
-| `de_facto_borders` | `True` | Disputed-territory setting of the adjacency lookups: the prompt hint, the pericoupling validation and the automatic map (§8). |
+| `de_facto_borders` | `False` | Disputed-territory setting of the adjacency lookups: the prompt hint, the pericoupling validation and the automatic map (§8). |
 | `coupling_standard` | `"lenient"` | Water-only-border setting of the adjacency lookups: the prompt hint, the pericoupling validation and the automatic map (§8). |
 | `maritime_adjacency` | `False` | Country level only: also count countries whose waters share a maritime boundary as adjacent, in the prompt hint, the pericoupling validation and the automatic map (§8). |
 | `generate_abstract` | `True` | One extra model call per result to write `result.abstract`; `False` skips it. |
@@ -1999,9 +2018,9 @@ Methods and properties:
 
 | Function | Returns | Description |
 |---|---|---|
-| `lookup_pericoupling(country_a, country_b, de_facto_borders=True, coupling_standard="lenient", maritime_adjacency=False)` | `PericouplingResult` | Full lookup with pair type and codes. |
-| `is_pericoupled(country_a, country_b, de_facto_borders=True, coupling_standard="lenient", maritime_adjacency=False)` | `bool \| None` | Quick check: True/False/None. |
-| `get_pericoupled_neighbors(country, de_facto_borders=True, coupling_standard="lenient", maritime_adjacency=False)` | `set[str]` | All pericoupled ISO codes. |
+| `lookup_pericoupling(country_a, country_b, de_facto_borders=False, coupling_standard="lenient", maritime_adjacency=False)` | `PericouplingResult` | Full lookup with pair type and codes. |
+| `is_pericoupled(country_a, country_b, de_facto_borders=False, coupling_standard="lenient", maritime_adjacency=False)` | `bool \| None` | Quick check: True/False/None. |
+| `get_pericoupled_neighbors(country, de_facto_borders=False, coupling_standard="lenient", maritime_adjacency=False)` | `set[str]` | All pericoupled ISO codes. |
 | `resolve_country_code(name_or_code, *, substring=True)` | `str \| None` | Resolve name/alias/demonym to ISO alpha-3; `substring=False` accepts only a whole code, name or alias. |
 | `get_country_name(code)` | `str` | ISO alpha-3 code to canonical English name. |
 
@@ -2015,10 +2034,10 @@ adds the countries whose waters share a maritime boundary — see §8
 
 | Function | Returns | Description |
 |---|---|---|
-| `lookup_adm1_pericoupling(adm1_a, adm1_b, de_facto_borders=True, coupling_standard="lenient")` | `Adm1PericouplingResult` | Full ADM1 lookup with pair type. |
-| `is_adm1_pericoupled(adm1_a, adm1_b, de_facto_borders=True, coupling_standard="lenient")` | `bool \| None` | Quick adjacency check at the ADM1 scale. |
-| `get_adm1_neighbors(adm1_code, de_facto_borders=True, coupling_standard="lenient")` | `set[str]` | All ADM1 neighbors (domestic + cross-border). |
-| `get_cross_border_neighbors(adm1_code, de_facto_borders=True, coupling_standard="lenient")` | `set[str]` | ADM1 neighbors in other countries only. |
+| `lookup_adm1_pericoupling(adm1_a, adm1_b, de_facto_borders=False, coupling_standard="lenient")` | `Adm1PericouplingResult` | Full ADM1 lookup with pair type. |
+| `is_adm1_pericoupled(adm1_a, adm1_b, de_facto_borders=False, coupling_standard="lenient")` | `bool \| None` | Quick adjacency check at the ADM1 scale. |
+| `get_adm1_neighbors(adm1_code, de_facto_borders=False, coupling_standard="lenient")` | `set[str]` | All ADM1 neighbors (domestic + cross-border). |
+| `get_cross_border_neighbors(adm1_code, de_facto_borders=False, coupling_standard="lenient")` | `set[str]` | ADM1 neighbors in other countries only. |
 | `get_adm1_codes_for_country(country)` | `set[str]` | All ADM1 codes inside the given country (name or ISO alpha-3). |
 | `get_adm1_info(adm1_code)` | `dict \| None` | Dict with keys `name` (canonical ADM1 name), `country_name`, `iso_a3` and `wb_region` (World Bank region code, e.g. `LCR`); `None` if the code is unknown. |
 | `get_adm1_country(adm1_code)` | `str \| None` | ISO alpha-3 country of the ADM1 region. |

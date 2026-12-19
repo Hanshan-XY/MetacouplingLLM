@@ -117,6 +117,9 @@ and the water classification completes three more country borders as all-water:
 BEN↔NER and MWI↔TZA bridged, GUY↔SUR ferry-only, the one new moderate-view subtraction; since the
 maintainer's `ua1` rulings of 2026-10-04 seven former roll-ups each have an ADM1 border that is not water-only:
 CHN↔PRK, CMR↔GAB, DEU↔LUX, FIN↔SWE, GRC↔TUR, MOZ↔TZA and MRT↔SEN).
+These counts include the [S2] disputed overlay; the loaders' default,
+`de_facto_borders=False`, drops its 16 ADM1 and 3 ADM0 pairs: ADM1 8,446 /
+8,010 / 7,622, ADM0 323 / 318 / 304 (lenient / moderate / stringent).
 
 The audits recorded in the per-overlay sections below (near-miss ground-truth,
 buffer re-screens, tolerance-band and snap-extras diagnostics, two-pass
@@ -444,9 +447,11 @@ ADM0 units, in alphabetical order, and their names), `line_types` (the types
 of the lines and areas that join the pair), `boundary_km` (the summed length
 Marine Regions records for the lines between the two countries' own
 territories; 0 for the 18 pairs joined only through a shared area) and
-`disputed_only`. The table holds 387 pairs among 194 units; 130 of them are
-also land pairs, and the other 257 take the default country view from 326 to
-583 pairs (578 with `de_facto_borders=False`). It follows the lines of
+`disputed_only`. The table holds 387 pairs among 194 units. The default view
+(`de_facto_borders=False`) leaves out the three `disputed_only` pairs; 129 of
+the other 384 are also land pairs, and the other 255 take the country view
+from 323 to 578 pairs. With `de_facto_borders=True`, 130 of the 387 are also
+land pairs, and the other 257 take it from 326 to 583. It follows the lines of
 version 12 as Marine Regions records them, unsettled and unilaterally claimed
 ones included, and takes no position on any of them.
 
@@ -456,7 +461,7 @@ ones included, and takes no position on any of them.
   and ADM1 (3,591-unit) layers *exclude* the 24-feature NDLSA disputed-areas
   layer, which carves contested tracts out of **both** neighbours and opens
   multi-km gaps — so the flanking units are recorded as non-adjacent even though
-  they meet along the de-facto line of control. The shipped data is the
+  they meet along the de-facto line of control. The shipped data files hold the
   **de-facto** view: such land is treated as part of its de-facto administrator.
   At **ADM0** this re-adds three country pairs — **`CHN`/`PAK`**, **`ISR`/`SYR`**
   & **`MAR`/`MRT`**. At **ADM1** the overlay is derived *independently* (country
@@ -468,9 +473,9 @@ ones included, and takes no position on any of them.
   (Western Sahara), `BTN005` Haa↔`CHN029` Tibet (Doklam), `ISR003` Jerusalem↔`PSE013`
   Ramallah (the Latrun no-man's-land), `SDN012` Southern Darfur / `SDN013` Southern
   Kordofan↔`SSD010` Warrap (Abyei). The runtime loaders
-  accept `de_facto_borders` (default `True`); passing `False` gives the
-  **strict** standard-layer view, which omits these pairs (3 ADM0 + 16 ADM1,
-  listed in `disputed_overlay_pairs.csv`).
+  accept `de_facto_borders` (default `False`), which gives the
+  **strict** standard-layer view, omitting these pairs (3 ADM0 + 16 ADM1,
+  listed in `disputed_overlay_pairs.csv`); passing `True` keeps them.
 
   **`CHN`/`PAK` is ADM0-only.** Gilgit-Baltistan and Ladakh/Jammu & Kashmir are
   disputed territories EXCLUDED from WB's ADM1 layer — **not** provinces (WB

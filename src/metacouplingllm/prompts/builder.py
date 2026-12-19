@@ -116,7 +116,7 @@ class PromptBuilder:
         self,
         max_examples: int = 2,
         *,
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
         maritime_adjacency: bool = False,
     ) -> None:
@@ -363,7 +363,7 @@ class PromptBuilder:
     def _build_coupling_hint(
         research_context: str,
         *,
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
         maritime_adjacency: bool = False,
     ) -> str | None:
@@ -531,7 +531,7 @@ class PromptBuilder:
     def _build_adm1_pericoupling_hint(
         research_context: str,
         *,
-        de_facto_borders: bool = True,
+        de_facto_borders: bool = False,
         coupling_standard: str = "lenient",
     ) -> str | None:
         """Scan research text for ADM1 region names and build a subnational hint.

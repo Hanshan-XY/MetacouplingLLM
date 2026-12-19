@@ -80,6 +80,7 @@ class CouplingColors:
     pericoupling: str = "#4CAF50"   # bright green (adjacent)
     telecoupling: str = "#ADD8E6"   # light blue (distant)
     na: str = "#D3D3D3"            # light grey (unknown / not in DB)
+    spillover: str = "#D9C7EA"     # light lavender (spillover systems)
     ocean: str = "#DCEEFB"          # light water blue (oceans + Caspian)
     lake: str = "#4A90D9"          # medium-dark blue (lakes overlay)
     border: str = "#888888"         # country border lines
@@ -692,6 +693,40 @@ def _get_supranational_centroid(
     return (pt.x, pt.y)
 
 
+def _separated_bloc_anchor(
+    world: gpd.GeoDataFrame,
+    members: list[str],
+    anchor: tuple[float, float],
+    avoid: list[tuple[float, float]],
+    min_sep: float,
+) -> tuple[float, float]:
+    """Move a bloc's arrow anchor away from another partner's anchor.
+
+    When *anchor* lies within *min_sep* of a point in *avoid* (the anchor
+    of a country that is not a member, such as Switzerland inside the EU),
+    the anchor moves to the member country whose anchor is nearest the
+    centre of the bloc's main landmass among those at least *min_sep* from
+    every point in *avoid*.  Otherwise *anchor* is returned unchanged.
+    """
+    def far_enough(xy):
+        return all((xy[0] - a[0]) ** 2 + (xy[1] - a[1]) ** 2 >= min_sep ** 2 for a in avoid)
+
+    if far_enough(anchor):
+        return anchor
+    rows = world.loc[world["iso_code"].isin(members)]
+    if rows.empty:
+        return anchor
+    combined = rows.geometry.union_all() if hasattr(rows.geometry, "union_all") else rows.geometry.unary_union
+    main = max(combined.geoms, key=lambda g: g.area) if combined.geom_type == "MultiPolygon" else combined
+    centre = (main.centroid.x, main.centroid.y)
+    candidates = []
+    for code in sorted(set(members)):
+        xy = _get_country_centroid(world, code)
+        if xy is not None and far_enough(xy):
+            candidates.append(((xy[0] - centre[0]) ** 2 + (xy[1] - centre[1]) ** 2, code, xy))
+    return min(candidates)[2] if candidates else anchor
+
+
 def _resolve_flow_endpoints(
     flow: dict[str, str],
     world: gpd.GeoDataFrame,
@@ -880,10 +915,35 @@ def _draw_flow_arrows(
     # the same country pair are spread apart with increasing curvature.
     pair_counts: dict[tuple, int] = {}
 
-    for flow in flows:
-        src_xy, tgt_xy, is_bidir = _resolve_flow_endpoints(flow, world)
+    # A bloc's anchor that falls next to a non-member partner's anchor
+    # (the EU's next to Switzerland's) moves to a member country, so the
+    # two partners' arrows end apart.
+    resolved = [(flow, *_resolve_flow_endpoints(flow, world)) for flow in flows]
+    country_ends = set()
+    for flow, src_xy, tgt_xy, _ in resolved:
+        if src_xy is not None and not flow.get("source_supranational_members"):
+            country_ends.add(src_xy)
+        if tgt_xy is not None and not flow.get("target_supranational_members"):
+            country_ends.add(tgt_xy)
+    xmin, _, xmax, _ = world.total_bounds
+    min_sep = 0.025 * (xmax - xmin)
+    moved: dict[tuple, tuple[float, float]] = {}
+
+    def _bloc_end(members, xy):
+        key = (frozenset(members), xy)
+        if key not in moved:
+            moved[key] = _separated_bloc_anchor(
+                world, list(members), xy, sorted(country_ends), min_sep,
+            )
+        return moved[key]
+
+    for flow, src_xy, tgt_xy, is_bidir in resolved:
         if src_xy is None or tgt_xy is None:
             continue
+        if flow.get("source_supranational_members"):
+            src_xy = _bloc_end(flow["source_supranational_members"], src_xy)
+        if flow.get("target_supranational_members"):
+            tgt_xy = _bloc_end(flow["target_supranational_members"], tgt_xy)
 
         category = flow.get("category", "").lower()
         color = _FLOW_ARROW_COLORS.get(category, _FLOW_ARROW_DEFAULT_COLOR)
@@ -985,6 +1045,7 @@ def _render_map(
         "intracoupling": colors.intracoupling,
         "pericoupling": colors.pericoupling,
         "telecoupling": colors.telecoupling,
+        "spillover": colors.spillover,
         "na": colors.na,
     }
     world["_color"] = world["coupling"].map(color_map)
@@ -1019,27 +1080,37 @@ def _render_map(
     if flows:
         flow_handles = _draw_flow_arrows(ax, world, flows)
 
-    # Legend — coupling categories
+    # Legend — coupling categories (spillover systems only when the map has any)
     legend_items = [
-        mpatches.Patch(
-            facecolor=colors.na,
-            edgecolor="black",
-            label="NA",
-        ),
         mpatches.Patch(
             facecolor=colors.intracoupling,
             edgecolor="black",
-            label="Intracoupling Countries",
+            label="Focal system",
         ),
         mpatches.Patch(
             facecolor=colors.pericoupling,
             edgecolor="black",
-            label="Pericoupling Countries",
+            label="Pericoupled systems",
         ),
         mpatches.Patch(
             facecolor=colors.telecoupling,
             edgecolor="black",
-            label="Telecoupling Countries",
+            label="Telecoupled systems",
+        ),
+    ]
+    if "spillover" in set(classification.values()):
+        legend_items.append(
+            mpatches.Patch(
+                facecolor=colors.spillover,
+                edgecolor="black",
+                label="Spillover systems",
+            )
+        )
+    legend_items += [
+        mpatches.Patch(
+            facecolor=colors.na,
+            edgecolor="black",
+            label="Not in the analysis",
         ),
         mpatches.Patch(
             facecolor=colors.disputed,
@@ -1085,7 +1156,7 @@ def plot_focal_country_map(
     custom_shapefile: str | Path | None = None,
     adm0_shapefile: str | Path | None = None,
     mentioned_countries: set[str] | None = None,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
 ) -> matplotlib.figure.Figure:
@@ -1395,9 +1466,10 @@ def plot_analysis_map(
     mentioned_countries_override: set[str] | None = None,
     focal_code_override: str | None = None,
     flows: list[dict[str, str]] | None = None,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
+    spillover_countries: set[str] | None = None,
 ) -> matplotlib.figure.Figure:
     """Generate a world map from a parsed LLM analysis result.
 
@@ -1455,6 +1527,11 @@ def plot_analysis_map(
     de_facto_borders, coupling_standard, maritime_adjacency:
         Forwarded to the pair lookup that colors each country (see
         :func:`metacouplingllm.knowledge.pericoupling.lookup_pericoupling`).
+    spillover_countries:
+        ISO alpha-3 codes of spillover systems, colored in their own
+        category ("Spillover systems") unless the country is the focal
+        country or one of the countries colored as a partner.  The
+        automatic map passes the map-data extraction's spillover countries.
 
     Returns
     -------
@@ -1570,6 +1647,8 @@ def plot_analysis_map(
                 classification[code] = "pericoupling"
             else:
                 classification[code] = "telecoupling"
+        elif spillover_countries and code in spillover_countries:
+            classification[code] = "spillover"
         else:
             classification[code] = "na"
 

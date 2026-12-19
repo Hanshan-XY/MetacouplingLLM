@@ -167,7 +167,7 @@ def test_the_assistant_gives_its_web_search_the_adapter_effort(monkeypatch, tmp_
     # The run's configuration records the effort and the adjacency settings.
     config = next(tmp_path.rglob("00_run_config.md")).read_text(encoding="utf-8")
     for row in ("| `reasoning_effort` | max |", "| `maritime_adjacency` | True |",
-                "| `coupling_standard` | lenient |", "| `de_facto_borders` | True |"):
+                "| `coupling_standard` | lenient |", "| `de_facto_borders` | False |"):
         assert row in config, row
 
 

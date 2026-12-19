@@ -1,5 +1,6 @@
 #!/usr/bin/env python
-"""One-command entry point: edge table -> region map -> indicators -> analysis.
+"""One-command entry point: edge table -> region map -> indicators -> analysis ->
+sensitivity checks -> decades -> supplementary figures.
 
 Usage:
     python run_all.py
@@ -17,10 +18,13 @@ HERE = Path(__file__).resolve().parent
 SRC_DIR = Path(os.environ.get("CARLSON2020_SUPPLEMENT", HERE / "source"))
 
 steps = ["00_build_edge_table.py", "01_build_region_map.py",
-         "02_compute_indicators.py", "03_analysis.py"]
+         "02_compute_indicators.py", "03_analysis.py", "04_sensitivity.py",
+         "05_decades.py", "06_supplementary_figures.py"]
 if not (SRC_DIR / "Table S4.xlsx").exists():
-    print(f"Source tables not found in {SRC_DIR}; using the pinned data/fishing_edge_table.csv.")
+    print(f"Source tables not found in {SRC_DIR}; using the pinned data/fishing_edge_table.csv "
+          "and the committed outputs/decade_regional.csv.")
     steps.remove("00_build_edge_table.py")
+    steps.remove("05_decades.py")
 
 for script in steps:
     print("\n" + "=" * 70)

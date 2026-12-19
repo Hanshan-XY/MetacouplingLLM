@@ -235,7 +235,7 @@ def _load_maritime_pairs() -> tuple[
 
 
 def _get_pairs(
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
 ) -> frozenset[frozenset[str]]:
@@ -244,9 +244,10 @@ def _get_pairs(
     Parameters
     ----------
     de_facto_borders:
-        ``True`` (default) returns the de-facto view (disputed land folded into
-        its de-facto administering country, e.g. China–Pakistan, Israel–Syria);
-        ``False`` subtracts the disputed-territory overlay.  See
+        ``False`` (default) uses the World Bank's standard boundaries, without
+        the disputed-territory overlay; ``True`` returns the de-facto view
+        (disputed land folded into its de-facto administering country, e.g.
+        China–Pakistan, Israel–Syria).  See
         ``data/disputed_overlay_pairs.csv`` and ``data/PROVENANCE.md``.
     coupling_standard:
         ``"lenient"`` (default) keeps every border, land or water;
@@ -300,7 +301,7 @@ def _get_pairs(
 def lookup_pericoupling(
     country_a: str,
     country_b: str,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
 ) -> PericouplingResult:
@@ -371,7 +372,7 @@ def lookup_pericoupling(
 
 def get_pericoupled_neighbors(
     country: str,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
 ) -> set[str]:
@@ -410,7 +411,7 @@ def get_pericoupled_neighbors(
 def is_pericoupled(
     country_a: str,
     country_b: str,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
 ) -> bool | None:
@@ -422,8 +423,8 @@ def is_pericoupled(
     both countries could not be resolved.
 
     See :func:`_get_pairs` for the adjacency settings: ``de_facto_borders``
-    (default ``True`` treats disputed land as part of its de-facto
-    administrator), ``coupling_standard`` and ``maritime_adjacency``.
+    (default ``False`` uses the World Bank's standard boundaries; ``True``
+    treats disputed land as part of its de-facto administrator), ``coupling_standard`` and ``maritime_adjacency``.
     """
     result = lookup_pericoupling(
         country_a, country_b, de_facto_borders, coupling_standard,

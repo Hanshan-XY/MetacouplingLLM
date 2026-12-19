@@ -372,10 +372,10 @@ def _check_maritime_adjacency(ns: dict[str, Any], out: str) -> None:
     assert neighbors("Japan", maritime_adjacency=True) == {
         "CHN", "KOR", "MNP", "PHL", "RUS",
     }
-    assert is_pericoupled("ARG", "GBR", maritime_adjacency=True) is True
     assert is_pericoupled(
-        "ARG", "GBR", de_facto_borders=False, maritime_adjacency=True,
-    ) is False
+        "ARG", "GBR", de_facto_borders=True, maritime_adjacency=True,
+    ) is True
+    assert is_pericoupled("ARG", "GBR", maritime_adjacency=True) is False
     # Guyana-Suriname: a river border with no fixed crossing, adjacent at sea.
     for standard in ("moderate", "stringent"):
         assert is_pericoupled("GUY", "SUR", coupling_standard=standard) is False

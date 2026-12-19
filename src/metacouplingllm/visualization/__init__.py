@@ -42,7 +42,7 @@ def plot_focal_country_map(
     custom_shapefile: str | Path | None = None,
     adm0_shapefile: str | Path | None = None,
     mentioned_countries: set[str] | None = None,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
 ) -> matplotlib.figure.Figure:
@@ -84,9 +84,10 @@ def plot_analysis_map(
     mentioned_countries_override: set[str] | None = None,
     focal_code_override: str | None = None,
     flows: list[dict[str, str]] | None = None,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
     maritime_adjacency: bool = False,
+    spillover_countries: set[str] | None = None,
 ) -> matplotlib.figure.Figure:
     """Generate a world map from a parsed LLM analysis result.
 
@@ -112,6 +113,7 @@ def plot_analysis_map(
         de_facto_borders=de_facto_borders,
         coupling_standard=coupling_standard,
         maritime_adjacency=maritime_adjacency,
+        spillover_countries=spillover_countries,
     )
 
 
@@ -126,7 +128,7 @@ def plot_focal_adm1_map(
     mentioned_countries: set[str] | None = None,
     mentioned_adm1_codes: set[str] | None = None,
     flows: list[dict[str, str]] | None = None,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
 ) -> matplotlib.figure.Figure:
     """Generate a subnational (ADM1) map colored by coupling type.

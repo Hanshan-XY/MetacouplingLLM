@@ -129,11 +129,14 @@ class TestAvocadoTradeScenario:
 class TestDeFactoBorders:
     """The de_facto_borders toggle for disputed-territory pairs (ADM0)."""
 
-    def test_disputed_pairs_present_by_default(self):
-        # Default (de-facto) view: disputed land folded into de-facto admin.
-        assert is_pericoupled("China", "Pakistan") is True       # Kashmir LoC
-        assert is_pericoupled("Israel", "Syria") is True         # Golan
-        assert is_pericoupled("Morocco", "Mauritania") is True   # Western Sahara
+    def test_disputed_pairs_present_in_the_de_facto_view(self):
+        # De-facto view: disputed land folded into its de-facto administrator.
+        for a, b in [("China", "Pakistan"), ("Israel", "Syria"), ("Morocco", "Mauritania")]:
+            assert is_pericoupled(a, b, de_facto_borders=True) is True
+
+    def test_default_is_the_world_bank_standard_view(self):
+        for a, b in [("China", "Pakistan"), ("Israel", "Syria"), ("Morocco", "Mauritania")]:
+            assert is_pericoupled(a, b) is False
 
     def test_disputed_pairs_absent_in_strict_view(self):
         assert (

@@ -645,24 +645,24 @@ def _render_adm1_map(
     # Legend
     legend_items = [
         mpatches.Patch(
-            facecolor=colors.na,
-            edgecolor="black",
-            label="NA",
-        ),
-        mpatches.Patch(
             facecolor=colors.intracoupling,
             edgecolor="black",
-            label="Intracoupling (Focal Region)",
+            label="Focal region",
         ),
         mpatches.Patch(
             facecolor=colors.pericoupling,
             edgecolor="black",
-            label="Pericoupling (Adjacent)",
+            label="Pericoupled regions",
         ),
         mpatches.Patch(
             facecolor=colors.telecoupling,
             edgecolor="black",
-            label="Telecoupling (Non-Adjacent)",
+            label="Telecoupled regions",
+        ),
+        mpatches.Patch(
+            facecolor=colors.na,
+            edgecolor="black",
+            label="Not in the analysis",
         ),
         mpatches.Patch(
             facecolor=colors.disputed,
@@ -729,7 +729,7 @@ def plot_focal_adm1_map(
     mentioned_countries: set[str] | None = None,
     mentioned_adm1_codes: set[str] | None = None,
     flows: list[dict[str, str]] | None = None,
-    de_facto_borders: bool = True,
+    de_facto_borders: bool = False,
     coupling_standard: str = "lenient",
 ) -> matplotlib.figure.Figure:
     """Generate a subnational map colored by coupling type relative to a focal ADM1 region.

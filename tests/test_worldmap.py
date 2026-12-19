@@ -1387,3 +1387,72 @@ def test_missing_viz_dependency_names_the_installable_package(
         ImportError, match=r"pip install metacouplingllm\[viz\]",
     ):
         mod._check_dependencies()
+
+
+class TestMapLegendSpilloverAndBlocAnchor:
+    """The country map's legend names, spillover systems and a bloc anchor kept
+    apart from a non-member partner (the paper's Fig. 2: the EU and Switzerland)."""
+
+    def _render(self, monkeypatch, spillover):
+        from metacouplingllm.visualization import worldmap
+
+        seen = {}
+        real = worldmap._render_map
+
+        def capture(world, classification, colors, title, figsize, flows=None):
+            seen["classification"] = classification
+            return real(world, classification, colors, title, figsize, flows=flows)
+
+        monkeypatch.setattr(worldmap, "_render_map", capture)
+        analysis = make_parsed_analysis(systems={"sending": {"name": "Indonesia"}})
+        fig = worldmap.plot_analysis_map(
+            analysis, focal_code_override="IDN",
+            mentioned_countries_override={"IDN", "CHN"},
+            spillover_countries=spillover, title="",
+        )
+        labels = [t.get_text() for t in fig.axes[0].get_legend().get_texts()]
+        title = fig.axes[0].get_title()
+        plt.close(fig)
+        return seen["classification"], labels, title
+
+    def test_legend_names_the_focal_system_and_the_partners(self, monkeypatch):
+        _, labels, title = self._render(monkeypatch, {"MYS"})
+        assert labels[:5] == ["Focal system", "Pericoupled systems", "Telecoupled systems",
+                              "Spillover systems", "Not in the analysis"]
+        assert "NA" not in labels
+        assert title == ""
+
+    def test_spillover_systems_have_their_own_class(self, monkeypatch):
+        classification, _, _ = self._render(monkeypatch, {"MYS", "CHN"})
+        assert classification["MYS"] == "spillover"
+        assert classification["CHN"] == "telecoupling"  # a partner keeps its color
+        assert classification["IDN"] == "intracoupling"
+
+    def test_no_spillover_entry_without_spillover_systems(self, monkeypatch):
+        classification, labels, _ = self._render(monkeypatch, None)
+        assert "Spillover systems" not in labels
+        assert "spillover" not in set(classification.values())
+
+    def test_bloc_anchor_moves_away_from_a_non_member_partner(self):
+        from metacouplingllm.knowledge.countries import expand_supranational
+        from metacouplingllm.visualization.worldmap import (
+            _get_country_centroid,
+            _get_supranational_centroid,
+            _get_world_geodataframe,
+            _separated_bloc_anchor,
+        )
+
+        world = _get_world_geodataframe()
+        members = expand_supranational("European Union")
+        anchor = _get_supranational_centroid(world, members)
+        che = _get_country_centroid(world, "CHE")
+        xmin, _, xmax, _ = world.total_bounds
+        min_sep = 0.025 * (xmax - xmin)
+        assert (anchor[0] - che[0]) ** 2 + (anchor[1] - che[1]) ** 2 < min_sep ** 2
+        moved = _separated_bloc_anchor(world, members, anchor, [che], min_sep)
+        assert (moved[0] - che[0]) ** 2 + (moved[1] - che[1]) ** 2 >= min_sep ** 2
+        assert moved in {_get_country_centroid(world, c) for c in members}
+        # No conflict: the anchor stays where it is.
+        usa = _get_country_centroid(world, "USA")
+        assert _separated_bloc_anchor(world, members, anchor, [usa], min_sep) == anchor
+
