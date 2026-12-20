@@ -14,7 +14,7 @@ web-research adjudications); items 11-14 were raised **2026-07-25** by the wu1
 water-screen unification; item 15 was raised **2026-09-01** by the maintainer's
 map review at the rj2 gate; item 16 was raised **2026-09-29** by the maintainer's
 map review at the gate of the fixed-crossing adjudication (ca1); items 17-20 were raised **2026-10-02** by the
-maintainer's map reviews at the gates of campaign jr1 (the rejections the adjudication rule sends to the maintainer); item 14 was resolved **2026-10-04** by the maintainer's ruling at the gate of campaign ua1 (one rule for every water-only row). Status codes: CLOSED (no action needed), RETAINED
+maintainer's map reviews at the gates of campaign jr1 (the rejections the adjudication rule sends to the maintainer); item 14 was resolved **2026-10-04** by the maintainer's ruling at the gate of campaign ua1 (one rule for every water-only row); item 21 was raised **2026-12-20** by the rater of the validation sample of December 2026 (`docs/VALIDATION_SAMPLING_PLAN_2026-12.md`, results `docs/VALIDATION_STUDY_2026-12.md`). Status codes: CLOSED (no action needed), RETAINED
 (edge confirmed genuine), DECISION (maintainer call pending).
 
 | # | pair | question [raised] | outcome | status |
@@ -39,6 +39,7 @@ maintainer's map reviews at the gates of campaign jr1 (the rejections the adjudi
 | 18 | GIN003<->SLE001 | jr1 second tranche (B137): a corridor-census pair ruled "Yes, their border is water-only." [2026-10-02] | **Not adjacent; no edge added** (the maintainer's follow-up answer: "No edge (Recommended)"). Faranah / Eastern: the WB polygons are 794 m apart, and Northern (Sierra Leone) and Nzérékoré (Guinea) meet between them along the Meli, a border accepted as water-only in the same campaign; Faranah and Eastern are the diagonal pair of that four-unit corner, as in the earlier four-point-corner rulings. The Yes is recorded as water between the units, not as adjacency. | CLOSED |
 | 19 | MWI002<->TZA025 | jr1 second tranche (B143): a corridor-census pair ruled "Yes, their border is water-only. The claim of  Malawi or Tanzania doesn’t change water-only results." [2026-10-02] | **No direct edge** (the maintainer's follow-up answer: "No direct edge (Recommended)"). Northern Region / Ruvuma: in the WB polygons the lake between them is a unit of its own, Malawi's "Area under National Administration" (MWI004, items 3-5); Northern Region–MWI004 (357.5 km) and MWI004–Ruvuma (158.0 km) are water-only edges, so the two stay connected through the lake unit, as in the 2026-09-01 re-rulings of Niassa–Central Region and Niassa–Northern Region. The Yes is recorded as water between the units, not as adjacency. | CLOSED |
 | 20 | RWA001<->UGA034 | jr1 second tranche (B150): a corridor-census pair [2026-10-02] | **Maintainer map ruling: "NO ADJACENCY (point contact)."** East / Isingiro on the Kagitumba (Muvumba): the units are not adjacent; no edge is added. | CLOSED |
+| 21 | JPN007<->JPN016 | validation sample of December 2026 (item M39, a border no screen nominated): rated NA, "Separated by marine waters. The shared boundary fall within the Seto Inland Sea" [2026-12-20] | **Not adjacent; the contact is denylisted** (the maintainer's decision: "it's ok to drop M39 as their border are really marine"). Hiroshima / Kagawa: the World Bank polygon of Kagawa is one shape of 3,893 km² against the prefecture's 1,877 km² of land, so it covers part of the Seto Inland Sea, and its 14.72 km contact with Hiroshima lies along that sea area off Hiroshima's islands (about 34.20-34.26 N, 133.43-133.51 E); the two prefectures share no land boundary. A scoping screen (World Bank units whose polygons are at least 20% sea against Natural Earth 10 m land) found 11 other edges with less than 10% land within 1 km of the shared arc on one side, among them Ehime–Hiroshima, Hyogo–Kagawa and Kagawa–Okayama; they are recorded here, not ruled. | CLOSED |
 
 ## Method notes
 
@@ -135,6 +136,13 @@ corridor-census pairs that never were edges. Record: `build_data/water_screen_re
 
 Count effects: edges 8,463 → 8,462 and the denylist 6 → 7; regions 3,374 unchanged; Bolivia–Peru stays adjacent (La Paz–Puno).
 Record: `build_data/water_screen_rebuild/uniform_acceptance/` (`ua1_maintainer_rulings_2026-10-04.txt`, `ua1_rulings.json`).
+
+## Decisions (maintainer, 2026-12-20) — the validation sample of December 2026
+
+1. **JPN007<->JPN016** — not adjacent (item 21); the contact goes to the denylist.
+
+Count effects: edges 8,462 → 8,461 and the denylist 7 → 8; regions 3,374 unchanged. The same day's rulings on two water rows (Cuvette–Plateaux given a fixed crossing; Kelantan–Narathiwat no longer water-only) are recorded in `docs/VALIDATION_STUDY_2026-12.md`.
+Record: `build_data/water_screen_rebuild/validation_2026-12/` (`drawn_ids.json`, the rated worksheets, `results.txt`).
 
 ## Placeholder-unit identities (complete enumeration, 2026-07-18)
 

@@ -13,6 +13,31 @@ file. The format is loosely based on
   and ADM1 maps drop the "Not in the analysis" entry; countries and
   regions outside the analysis keep their grey color, and the legend keys
   only the coupling categories, the disputed areas and the flows.
+- **Three ADM1 corrections from the validation sample of December 2026**
+  (maintainer rulings of 2026-12-20; `docs/VALIDATION_STUDY_2026-12.md`):
+  Cuvette–Plateaux (COG003↔COG009) has a fixed crossing, the RN2 bridge over
+  the Alima at Oyo, which the location test had missed because the World
+  Bank line runs about 1.1 km off the river there; Kelantan–Narathiwat
+  (MYS003↔THA032) is no longer water-only, the boundary following a
+  watershed west of the Golok's source; and Hiroshima–Kagawa (JPN007↔JPN016),
+  which meet only across the sea area of Kagawa's polygon, joins the
+  denylist (`docs/FUTURE_EDGE_AUDITS.md` #21). ADM1 edges 8,462 → 8,461
+  (default lookups 8,446 → 8,445); water-only pairs 824 → 823, 388 with a
+  fixed crossing and 435 without; moderate and stringent unchanged (8,026 and
+  7,638; 8,010 and 7,622 by default); ADM0 unchanged.
+
+### Added
+
+- **The validation sample of December 2026**: the plan
+  (`docs/VALIDATION_SAMPLING_PLAN_2026-12.md`), its sampler and scorer
+  (`scripts/draw_validation_sample_2026_12.py`,
+  `scripts/analyze_validation_2026_12.py`) and the results
+  (`docs/VALIDATION_STUDY_2026-12.md`): the precision of the fixed-crossing
+  flags closed without the maintainer (25/25 confirmed crossings right; 1 of
+  25 confirmed no-crossings missed one), no missed water-only border among 49
+  rated borders no screen nominated, and the second rater's agreement with
+  the maintainer's decisions (19/20; κ = 0.880 over 50 rows with the July
+  study's).
 
 ## [0.3.2] — 2026-12-18
 

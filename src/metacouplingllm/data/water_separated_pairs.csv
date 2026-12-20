@@ -417,7 +417,6 @@ adm1,LVA079,LVA088,False,river,Bārta (Bartuva) River,water-only border on a sha
 adm1,MLI003,SEN019,True,river,Falémé River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,MNE014,MNE021,True,river,Tara River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,B
 adm1,MWI002,TZA017,True,river,Songwe River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
-adm1,MYS003,THA032,True,river,Golok River (Sungai Golok / Sungai Kolok),water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,PAN003,PAN007,True,river,Río Santa María,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,PRY009,PRY017,True,river,Ypané River (Río Ypané),water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,RWA001,UGA094,True,river,"Kagitumba River (lower reach of the Muvumba/Mulindi system; called ""Chizinga/Tsh",water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
@@ -458,7 +457,7 @@ adm1,CIV034,CIV037,False,river,Comoé River,water-only border on a shared edge (
 adm1,COD007,COD022,False,river,Kwango River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,COD022,COD025,False,river,"Kwango River (Muana confluence to Kasaï confluence), then Kasaï River (to Loange",water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,COD026,COD029,False,river,Mongala River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
-adm1,COG003,COG009,False,river,Alima River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
+adm1,COG003,COG009,True,river,Alima River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,COL001,COL032,False,river,Apaporis River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,A
 adm1,COL002,COL008,True,river,Magdalena River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,B
 adm1,COL002,COL028,True,river,Magdalena River,water-only border on a shared edge (edge screens; two-model adjudication),cross-vendor,B

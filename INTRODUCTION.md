@@ -297,7 +297,7 @@ Two geographic adjacency databases validate LLM coupling classifications:
 | Database | Scope | Coverage |
 |---|---|---|
 | Country-level | Countries and territories | Full global (ISO alpha-3) |
-| ADM1 (subnational) | First-level administrative regions | 3,374 regions, 8,446 shared-border pairs (8,010 under the `moderate` coupling standard; 8,462 and 8,026 with `de_facto_borders=True`), 196 countries |
+| ADM1 (subnational) | First-level administrative regions | 3,374 regions, 8,445 shared-border pairs (8,010 under the `moderate` coupling standard; 8,461 and 8,026 with `de_facto_borders=True`), 196 countries |
 
 Functions: `is_pericoupled()`, `get_pericoupled_neighbors()`, `lookup_adm1_pericoupling()`, etc.
 
@@ -577,10 +577,10 @@ The same tables feed the optional LLM-assisted helpers (natural-language study s
 | Precomputed embeddings (`chunk_embeddings.npy` + `chunk_embeddings.manifest.json`) | 10,970 × 768 float16 vectors (`BAAI/bge-base-en-v1.5`), one per chunk of the 421 papers, so the corpus never has to be re-encoded; the manifest records the chunk count and chunk-order fingerprint they were built from |
 | BibTeX database (telecoupling_literature.bib) | 265 empirical journal articles (2013–2026) with metadata for literature recommendation |
 | Country pericoupling database (CSV) | Global country-pair adjacency classification |
-| ADM1 edge list (CSV) | 8,462 subnational shared-border pairs across 3,374 regions in 196 countries (World Bank Official Boundaries, 2026-05-14; see `data/PROVENANCE.md`) |
+| ADM1 edge list (CSV) | 8,461 subnational shared-border pairs across 3,374 regions in 196 countries (World Bank Official Boundaries, 2026-05-14; see `data/PROVENANCE.md`) |
 | ADM1 alias table (CSV) | 1,256 English exonyms / alternative spellings for 922 ADM1 regions in 140 countries (e.g. Bavaria→Bayern, Tuscany→Toscana), so `resolve_adm1_code` matches common English names; deterministically validated (see `data/PROVENANCE.md`) |
-| Water-only border files (CSV) | `water_separated_pairs.csv`: the 843 water-only pairs (824 ADM1 + 19 ADM0 roll-ups), each with a `has_bridge` fixed-crossing flag (ADM1: 388 with a crossing, 436 without), read by `coupling_standard`; `water_classification_pairs.csv`: the 824 ADM1 rows with their adjudication evidence |
-| Disputed-territory overlay and edge-correction files (CSV) | `disputed_overlay_pairs.csv`: 19 pairs (16 ADM1 + 3 ADM0), read by `de_facto_borders`; `sliver_corridor_relabel.csv` (11 rows), `land_gap_overlay_pairs.csv` (5 pairs) and `denylist_pairs.csv` (7 pairs): the reviewed corrections behind the ADM1 edge list (see `data/PROVENANCE.md`) |
+| Water-only border files (CSV) | `water_separated_pairs.csv`: the 842 water-only pairs (823 ADM1 + 19 ADM0 roll-ups), each with a `has_bridge` fixed-crossing flag (ADM1: 388 with a crossing, 435 without), read by `coupling_standard`; `water_classification_pairs.csv`: the 823 ADM1 rows with their adjudication evidence |
+| Disputed-territory overlay and edge-correction files (CSV) | `disputed_overlay_pairs.csv`: 19 pairs (16 ADM1 + 3 ADM0), read by `de_facto_borders`; `sliver_corridor_relabel.csv` (11 rows), `land_gap_overlay_pairs.csv` (5 pairs) and `denylist_pairs.csv` (8 pairs): the reviewed corrections behind the ADM1 edge list (see `data/PROVENANCE.md`) |
 | Maritime boundary pairs (CSV) | `maritime_adjacency_pairs.csv`: 387 country pairs whose waters share a boundary in the Marine Regions Maritime Boundaries Geodatabase v12 (Flanders Marine Institute, 2023; CC BY 4.0), read by `maritime_adjacency` (see `data/PROVENANCE.md`) |
 | Framework examples | Five case studies from the literature corpus (Wolong Nature Reserve, South American food trade, global marine fishing, Michigan groundwater and trout streams, transatlantic wood pellets), laid out coupling-first; the best matches (`max_examples`, default 2) are injected into the prompt |
 
