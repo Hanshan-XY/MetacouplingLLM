@@ -1,8 +1,8 @@
 # Reproducing the pericoupling database — step-by-step manual
 
 This manual walks through regenerating and verifying the two bundled adjacency
-datasets — the ADM1 edge list (8,462 subnational shared-border pairs) and the
-ADM0 country matrix (326 pairs) with their water-only classification (824
+datasets — the ADM1 edge list (8,461 subnational shared-border pairs) and the
+ADM0 country matrix (326 pairs) with their water-only classification (823
 ADM1 pairs / 19 ADM0 roll-ups) — from scratch. It is written for a reader who
 has never touched the pipeline (§8 covers the optional maritime table).
 Companion documents:
@@ -31,8 +31,8 @@ important to know which one you are testing:
 2. **Audit traceability** (read, don't re-run). The reviewed inputs of Stages 3
    and 4 were *discovered* by deterministic Python screens and *adjudicated* by
    a frozen two-pass AI design (blind GPT-5.6 Sol research, then Sonnet-5
-   adversarial judgment) and the maintainer's map rulings (on record for 561 of
-   the 824 water rows; each land-gap and denylist row carries its own source or
+   adversarial judgment) and the maintainer's map rulings (on record for 560 of
+   the 823 water rows; each land-gap and denylist row carries its own source or
    ruling). Those verdicts are frozen
    history: every water row carries its provenance in a `source` column, every
    denylist row its evidence and ruling,
@@ -118,10 +118,10 @@ default `False` gives the counts in §7):
 
 | count | value |
 |---|---|
-| ADM1 edges (lenient) | 8,462 (3,374 regions, 196 countries) |
+| ADM1 edges (lenient) | 8,461 (3,374 regions, 196 countries) |
 | ADM1 moderate / stringent | 8,026 / 7,638 |
-| water-only ADM1 | 824 = 388 with a fixed crossing / 436 without |
-| water-only provenance | `adjudication` all `cross-vendor`; `verification_tier` A 561 / B 119 / C 144 |
+| water-only ADM1 | 823 = 388 with a fixed crossing / 435 without |
+| water-only provenance | `adjudication` all `cross-vendor`; `verification_tier` A 560 / B 119 / C 144 |
 | ADM0 pairs (lenient / moderate / stringent) | 326 / 321 / 307 |
 | ADM0 water roll-ups | 19 |
 
@@ -162,15 +162,15 @@ in `scripts/apply_overlays.py`):
   Geometry-validated: an assigned tract that does not touch its administrator's
   territory (unless it touches no unit at all) or an authored province that does
   not touch its tract fails loudly.
-  → **8,438**; this is the base file the geometry build writes (the seven
+  → **8,438**; this is the base file the geometry build writes (the eight
   denylisted contacts still in it; `build_all.py` checks that each is present).
 - **S3 — water-only classification.** `scripts/apply_overlays.py` reads
-  `water_classification_pairs.csv` (824 rows; the build reads no Natural Earth
-  layer): it flags 798 existing edges water-only (`water_type`, `water_body`,
+  `water_classification_pairs.csv` (823 rows; the build reads no Natural Earth
+  layer): it flags 797 existing edges water-only (`water_type`, `water_body`,
   `has_bridge`) and adds the 26 water borders between non-touching units, each
-  with its water row → **8,464**; water rows **824**.
+  with its water row → **8,464**; water rows **823**.
 - **S4 — edge corrections.** +5 land-gap edges (`land_gap_overlay_pairs.csv`)
-  and −7 denylisted contacts (`denylist_pairs.csv`) → **8,462**; the ADM0
+  and −8 denylisted contacts (`denylist_pairs.csv`) → **8,461**; the ADM0
   roll-up is then recomputed once (a country pair is water-only iff *all* its
   ADM1 crossings are; bridged iff *any* is). S3–S4 leave the ADM0 pair set as it
   is (the engine would mark a country pair adjacent if an added cross-country
@@ -206,8 +206,8 @@ shipped files, the check that the engine's inputs are exactly the reviewed
 files, loader behavior for
 `de_facto_borders` × `coupling_standard`, and **doc-drift guards**:
 `tests/test_docs_capabilities.py` requires `docs/METHODS_adjacency.md` to
-contain the five current headline counts as tokens (`8,462`, `8,026`,
-`824 ADM1`, `326`, `19 ADM0`), requires `data/PROVENANCE.md` to carry each
+contain the five current headline counts as tokens (`8,461`, `8,026`,
+`823 ADM1`, `326`, `19 ADM0`), requires `data/PROVENANCE.md` to carry each
 SHA-256 pin in full and this file the first 8 characters of each pin, and
 checks that `INTRODUCTION.md` §1, `README.md` "Core Capabilities" and
 `MANUAL.md` §12 name the features of the test's registry that exist in the
@@ -223,7 +223,7 @@ manifest is written by S2 from the NDLSA layer, the tract administrators taken
 from Natural Earth v5.1.2 and the province attributions authored in the build
 script (which also holds the S1 unit merge, `_ADM1_UNIT_MERGES`), and the other
 **three** are the inputs of Stages 3 and 4 (836 rows:
-824 water rows, 26 of them adding an edge, 5 land edges and 7 removals). The
+823 water rows, 26 of them adding an edge, 5 land edges and 8 removals). The
 engine (`scripts/apply_overlays.py`) holds only behavior; editing a file and
 re-running the engine is the supported way to change Stages 3 and 4:
 
@@ -231,9 +231,9 @@ re-running the engine is the supported way to change Stages 3 and 4:
 |---|---|
 | `sliver_corridor_relabel.csv` | S1 input: 10 host polygons (11 rows; the build moves 12 corridors) reassigned before contiguity |
 | `disputed_overlay_pairs.csv` | S2 output: 16 ADM1 + 3 ADM0 de-facto pairs (the loaders drop them when `de_facto_borders=False`) |
-| `water_classification_pairs.csv` | S3: water flags on 798 existing edges and 26 water borders between non-touching units added as edges (`adds_edge`); per-row `water_type`, `water_body`, `has_bridge`, `adjudication`, `verification_tier` and discovery provenance in `source` (composition by origin: `data/PROVENANCE.md`) |
+| `water_classification_pairs.csv` | S3: water flags on 797 existing edges and 26 water borders between non-touching units added as edges (`adds_edge`); per-row `water_type`, `water_body`, `has_bridge`, `adjudication`, `verification_tier` and discovery provenance in `source` (composition by origin: `data/PROVENANCE.md`) |
 | `land_gap_overlay_pairs.csv` | S4: +5 land edges (four sub-tolerance borders, and Samukh↔Yevlakh, whose polygons meet only at a point) |
-| `denylist_pairs.csv` | S4: −7 contacts found not to be borders, each with its evidence and ruling; checked present in the geometry build's output before removal |
+| `denylist_pairs.csv` | S4: −8 contacts found not to be borders, each with its evidence and ruling; checked present in the geometry build's output before removal |
 
 Engine semantics worth knowing:
 
@@ -253,7 +253,7 @@ Engine semantics worth knowing:
 
 **What is deliberately NOT re-run.** The AI adjudication (blind GPT-5.6 Sol
 research, then Sonnet-5 adversarial judgment) and the maintainer's map rulings
-are frozen history. Of the 824 water rows, 561 (tier A) carry a maintainer
+are frozen history. Of the 823 water rows, 560 (tier A) carry a maintainer
 ruling on record; the other 263 (tier B 119, tier C 144) are accepted because
 both passes agreed at high confidence with nothing flagged. The preregistered
 validation study measured the precision of that route (98.7%, 75 of the 76
@@ -295,12 +295,14 @@ candidate was hand-picked:
   and nominations (`gd1_screens.csv`, report `gd1_report.txt`), and
   `build_data/water_screen_rebuild/rule_rejections/run_screens_mr1.py` the current record,
   with the cross-type union at every ladder width (`mr1_screens.csv`). The seven
-  denylisted contacts, which the screens nominated before they were removed, are
+  denylisted contacts that the screens nominated before they were removed are
   measured the same way by
   `build_data/water_screen_rebuild/false_contacts/screens_false_contacts.py`
   (`false_contacts_screens.csv`; it stops unless the two contacts that are in the
-  record reproduce their rows there), so the screens' figures cover every pair with a
-  border arc, the 8,419 edges and the seven false contacts.
+  record reproduce their rows there); the eighth, Hiroshima↔Kagawa, was an edge
+  when the record was taken and is in it, nominated by no screen; so the screens'
+  figures cover every pair with a border arc, the 8,418 edges and the eight
+  denylisted contacts.
 - **Edge screens on the arc:** Natural Earth river ladder
   (`ne_10m_rivers_lake_centerlines`, 1:10M, named rivers): ≥ 0.50 within 2.5 km,
   rungs 5/10/15/20 km; Natural Earth lake ladder (`ne_10m_lakes`): ≥ 0.40 within
@@ -378,7 +380,7 @@ or rail bridge, causeway, dam-top road or tunnel) links the two units — a
 crossing on a closed border or a disused line with its track in place counts,
 one under construction does not; `"stringent"` drops all water-only pairs).
 The edge counts in §2 are the loaders' views under these two toggles and
-nothing else; with `de_facto_borders=False` they are 8,446 / 8,010 / 7,622 at
+nothing else; with `de_facto_borders=False` they are 8,445 / 8,010 / 7,622 at
 ADM1 and 323 / 318 / 304 at ADM0 (lenient / moderate / stringent). The
 water-only rows count the rows of the water table, and the provenance row the
 `adjudication` and `verification_tier` columns of the water file; neither

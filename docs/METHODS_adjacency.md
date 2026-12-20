@@ -39,30 +39,31 @@ validation record* of those reviews, not steps a reader re-runs.
    validated per tract. The geometry build (`scripts/build_pericoupling_db.py`)
    ends here and writes the base edge list.
 3. **Water-only classification.** One reviewed file,
-   `data/water_classification_pairs.csv` (824 rows), flags **798** existing edges
+   `data/water_classification_pairs.csv` (823 rows), flags **797** existing edges
    water-only — each with its water type, water body and crossing flag — and
    adds the **26** water borders between units whose banks the source digitizes
    apart, each with its water row; `coupling_standard` reads the result. Every row
    was nominated by a **deterministic Python screen** before any human or AI
-   adjudication — the 798 by the edge screens, which run on one definition of the
+   adjudication — the 797 by the edge screens, which run on one definition of the
    shared border, the border arc of §8 (the Natural Earth river and lake ladders,
    HydroRIVERS, HydroLAKES, a combined river and a combined lake screen, and a
    cross-type union), the 26 by the corridor census of non-touching pairs (§8) — so
    the discovery is auditable and the verdicts are frozen (whole-graph
-   attributability 824/824).
+   attributability 823/823).
 4. **Edge corrections.** Reviewed corrections that add or remove non-water edges:
    **+5** land borders the geometry does not join (`data/land_gap_overlay_pairs.csv`):
    four genuine sub-tolerance borders the exact-contact rule misses (found by the
    tolerance-band audit, §2.4/§4) and Samukh↔Yevlakh, whose World Bank polygons meet
    only at a point (a land and reservoir border of about 15 km, maintainer map ruling
-   after the corridor census, §8); and **−7** contacts found in the water adjudication not to be borders
+   after the corridor census, §8); and **−8** contacts found not to be borders, seven in the water
+   adjudication and one in the validation sample of December 2026
    (`data/denylist_pairs.csv`; each checked present in the geometry before it is
    removed). The ADM0 water roll-up is then computed once. Stages 3 and 4 are
    applied by `scripts/apply_overlays.py`.
 
 **ADM1 provenance chain (every number reproducible from the shipped CSVs):**
 
-Every pipeline step appears in **execution order**, and each row shows the edge count *before → after*; the *water-only* column is the running count that drives the three views (824 = 388 with a fixed crossing / 436 without). S1–S2 = the geometry build (`scripts/build_pericoupling_db.py`, which writes the 8,438-row base file, the seven denylisted contacts still in it); S3–S4 = the reviewed inputs applied by `scripts/apply_overlays.py`.
+Every pipeline step appears in **execution order**, and each row shows the edge count *before → after*; the *water-only* column is the running count that drives the three views (823 = 388 with a fixed crossing / 435 without). S1–S2 = the geometry build (`scripts/build_pericoupling_db.py`, which writes the 8,438-row base file, the eight denylisted contacts still in it); S3–S4 = the reviewed inputs applied by `scripts/apply_overlays.py`.
 
 | step (execution order) | ADM1 edges | water-only | source / reason |
 |---|---|---|---|
@@ -70,16 +71,16 @@ Every pipeline step appears in **execution order**, and each row shows the edge 
 | **S1** − source-relabel of cross-country sliver corridors | 8,427 → 8,425 | — | §10: removes 4 fabricated cross-country edges (Migori↔Arusha, Taita-Taveta↔Arusha, Salta↔Potosí, Braničevo↔Mehedinți), makes 2 Kenya survey-line pairs native (Kajiado↔Kilimanjaro, Narok↔Mara) |
 | **S1** − unit merge (reviewed source-data artifact) | 8,425 → 8,422 | — | §10 / `docs/FUTURE_EDGE_AUDITS.md` #10: RUS050 ("Name Unknown", GAUL-split western salient of Kalmykia — Gorodovikovsky + Yashaltinsky raions) merged into RUS024 — a net −3 edge rows: the internal 19.8 km raion-line edge dissolves, and the salient's Rostov (187.3 km) and Stavropol (143.6 km) frontage rows fold into the existing RUS024 edges (388.7 → 576.0 km; 282.9 → 426.6 km) instead of remaining separate (maintainer decision 2026-07-18) |
 | **S2** + de-facto disputed overlay (NDLSA) | 8,422 → 8,438 | — | +16 province pairs whose sole link is a disputed tract; **the geometry build writes this base file** |
-| **S3** water-only classification of existing edges | 8,438 → 8,438 | — → 798 | 798 rows of `data/water_classification_pairs.csv` on a shared edge (689 river / 109 lake; 381 with a fixed crossing; tiers A 535 / B 119 / C 144), each nominated by the edge screens on its border arc (§8) and adjudicated by the two-model design; discovery provenance per row in `source`, composition in `data/PROVENANCE.md` |
-| **S3** + water borders between non-touching units | 8,438 → 8,464 | 798 → 824 | +26 edges with their water rows (`adds_edge`; 23 river / 3 lake; 7 with a fixed crossing; tier A), nominated by the corridor census (§8) and adjudicated |
-| **S4** + land-gap borders (four *discovered* by the S1 tolerance-band audit, §2.4/§4; one after the corridor census, §8) | 8,464 → 8,469 | 824 → 824 | +4 genuine sub-tolerance land borders (Egypt–Libya 0.4 m … a domestic Anguilla pair) and Samukh↔Yevlakh, whose World Bank polygons meet only at a point (a land and reservoir border of about 15 km; maintainer map ruling 2026-09-27); no water rows |
-| **S4** − denylist of reviewed non-adjacent contacts | 8,469 → 8,462 | 824 → 824 | `data/denylist_pairs.csv`, 7 contacts found in the water adjudication not to be borders (register `docs/FUTURE_EDGE_AUDITS.md` #7, #8, #11–#14, #16): Grand Gedeh↔Rivercess (a quadripoint stretched into a 1.12 km cardinal-leg connector, a World Bank shape signature) and Apure↔Amazonas (a 2.35 km mid-river seam contradicted by Amazonas' territorial-division law), maintainer decisions 2026-07-18; the Kasba Lake four-corners point CAN003↔CAN006, a point contact on the Lake Edward boundary COD009↔UGA102 and a diagonal non-adjacency in Lake Victoria TZA016↔UGA040, whose World Bank arcs are stable across tolerances and which rest on the maintainer's official-map check (2026-07-25); and, on the same basis, Franche-Comté↔Bern FRA011↔CHE006, a 0.82 km contact on the Doubs at Biaufond that official maps show as a corner where the two units come close without meeting (2026-09-29); and La Paz↔Callao BOL004↔PER007, a 62 km contact inside Lake Titicaca with a World Bank polygon named Callao whose largest part is a mislabelled fragment of the Puno region, ruled not adjacent by the maintainer (2026-10-04, `ua1`) |
-| **shipped (lenient, the default standard)** | **8,462** | 824 | 3,374 regions, 196 countries — every edge kept |
-| moderate | **8,026** | −436 | 8,462 − 436 water-only pairs with no fixed crossing |
-| stringent | **7,638** | −824 | 8,462 − all 824 water-only pairs |
+| **S3** water-only classification of existing edges | 8,438 → 8,438 | — → 797 | 797 rows of `data/water_classification_pairs.csv` on a shared edge (688 river / 109 lake; 381 with a fixed crossing; tiers A 534 / B 119 / C 144), each nominated by the edge screens on its border arc (§8) and adjudicated by the two-model design; discovery provenance per row in `source`, composition in `data/PROVENANCE.md` |
+| **S3** + water borders between non-touching units | 8,438 → 8,464 | 797 → 823 | +26 edges with their water rows (`adds_edge`; 23 river / 3 lake; 7 with a fixed crossing; tier A), nominated by the corridor census (§8) and adjudicated |
+| **S4** + land-gap borders (four *discovered* by the S1 tolerance-band audit, §2.4/§4; one after the corridor census, §8) | 8,464 → 8,469 | 823 → 823 | +4 genuine sub-tolerance land borders (Egypt–Libya 0.4 m … a domestic Anguilla pair) and Samukh↔Yevlakh, whose World Bank polygons meet only at a point (a land and reservoir border of about 15 km; maintainer map ruling 2026-09-27); no water rows |
+| **S4** − denylist of reviewed non-adjacent contacts | 8,469 → 8,461 | 823 → 823 | `data/denylist_pairs.csv`, 8 contacts found not to be borders, seven in the water adjudication and one in the validation sample of December 2026 (register `docs/FUTURE_EDGE_AUDITS.md` #7, #8, #11–#14, #16, #21): Grand Gedeh↔Rivercess (a quadripoint stretched into a 1.12 km cardinal-leg connector, a World Bank shape signature) and Apure↔Amazonas (a 2.35 km mid-river seam contradicted by Amazonas' territorial-division law), maintainer decisions 2026-07-18; the Kasba Lake four-corners point CAN003↔CAN006, a point contact on the Lake Edward boundary COD009↔UGA102 and a diagonal non-adjacency in Lake Victoria TZA016↔UGA040, whose World Bank arcs are stable across tolerances and which rest on the maintainer's official-map check (2026-07-25); and, on the same basis, Franche-Comté↔Bern FRA011↔CHE006, a 0.82 km contact on the Doubs at Biaufond that official maps show as a corner where the two units come close without meeting (2026-09-29); and La Paz↔Callao BOL004↔PER007, a 62 km contact inside Lake Titicaca with a World Bank polygon named Callao whose largest part is a mislabelled fragment of the Puno region, ruled not adjacent by the maintainer (2026-10-04, `ua1`); and Hiroshima↔Kagawa JPN007↔JPN016, a 14.72 km contact along the part of the Seto Inland Sea that Kagawa's World Bank polygon covers (one shape of 3,893 km² against the prefecture's 1,877 km² of land), where the two prefectures share no land boundary, ruled not adjacent by the maintainer (2026-12-20; no screen had nominated it) |
+| **shipped (lenient, the default standard)** | **8,461** | 823 | 3,374 regions, 196 countries — every edge kept |
+| moderate | **8,026** | −435 | 8,461 − 435 water-only pairs with no fixed crossing |
+| stringent | **7,638** | −823 | 8,461 − all 823 water-only pairs |
 
 These are the views with `de_facto_borders=True`. The loaders' default,
-`de_facto_borders=False`, drops the 16 S2 overlay edges: 8,446 lenient, 8,010
+`de_facto_borders=False`, drops the 16 S2 overlay edges: 8,445 lenient, 8,010
 moderate, 7,622 stringent.
 
 **What Stage 1 changed vs a naïve build (add/remove reasons):** removed 4
@@ -91,19 +92,20 @@ their border territory back to Mara/Kilimanjaro); the Malta false edge
 (Balzan↔Iklin, ~31 m apart) never appears at tolerance 0, so it needs no
 denylist entry.
 
-**Water-only set = 824 ADM1** (388 with a fixed crossing / 436 without) + **19
-ADM0** roll-ups, from one file (`data/water_classification_pairs.csv`): 798 on a
-shared edge and 26 between non-touching units. Every one of the 824 is nominated
-by the screens run over every edge: the 798 by the edge screens on their border
-arc (§8), the 26 by the corridor census (whole-graph attributability 824/824).
-("Every edge" means every edge with a shared border arc to sample: 8,419 of the
-8,462. The 16 de-facto overlay edges meet only across a disputed tract, so they
+**Water-only set = 823 ADM1** (388 with a fixed crossing / 435 without) + **19
+ADM0** roll-ups, from one file (`data/water_classification_pairs.csv`): 797 on a
+shared edge and 26 between non-touching units. Every one of the 823 is nominated
+by the screens run over every edge: the 797 by the edge screens on their border
+arc (§8), the 26 by the corridor census (whole-graph attributability 823/823).
+("Every edge" means every edge with a shared border arc to sample: 8,418 of the
+8,461. The 16 de-facto overlay edges meet only across a disputed tract, so they
 have no arc in the standard layer, and none is water-only; the 26 non-touching
 pairs are the corridor census's domain; and the land edge Samukh↔Yevlakh, added by
 maintainer ruling, meets only at a point in the source. The screens' own counts are stated as run,
-over every pair with a border arc: those 8,419 edges and the seven false contacts of the denylist,
-which the screens nominated before adjudication found them not to be borders, 8,426 pairs; 3,291
-of them are nominated, of which 798 are water-only, seven are the false contacts and 2,486 were
+over every pair with a border arc: those 8,418 edges and the eight contacts of the denylist — the
+seven false contacts, which the screens nominated before adjudication found them not to be borders,
+and Hiroshima↔Kagawa, an edge when the screens ran, which none nominated — 8,426 pairs; 3,291
+of them are nominated, of which 797 are water-only, seven are the false contacts and 2,487 were
 rejected.) Earlier discovery campaigns — the ~1 km
 near-miss net and the 1–100 km lake band (6 of the 26 non-touching rows), the
 5 km/10 km widening re-screens (13 rows on existing edges), and the 2026-07-02/04
@@ -131,7 +133,7 @@ stringent drops all 19 roll-ups. DEU↔LUX, CMR↔GAB and MOZ↔TZA, all-water u
 
 ---
 
-> **Note.** Sections 2–4 below are the *validation record* for the shipped parameter-free design: why **exact contact (tolerance 0)** is safe (the tolerance sensitivity sweep and the sub-55 m band audit), and why `border_length_km` is the full geodesic shared-boundary length. The audits described here produced the reviewed correction manifests the build replays; the authoritative counts are the provenance ledger above (shipped 8,462 / moderate 8,026 / water-only 824).
+> **Note.** Sections 2–4 below are the *validation record* for the shipped parameter-free design: why **exact contact (tolerance 0)** is safe (the tolerance sensitivity sweep and the sub-55 m band audit), and why `border_length_km` is the full geodesic shared-boundary length. The audits described here produced the reviewed correction manifests the build replays; the authoritative counts are the provenance ledger above (shipped 8,461 / moderate 8,026 / water-only 823).
 
 ## 1. Contiguity rule: rook, not queen
 
@@ -641,21 +643,21 @@ by default.
 
 **Data.** Since 2026-07-25 each row also carries two **structured provenance**
 columns appended after `note` — `adjudication` (the process class; uniformly
-`cross-vendor` across all 824 rows after ru1/wu1/wu2/rj2/nt2/dc1/pr1/cc1/jr1/ua1) and `verification_tier`
-(the evidence strength: **A 561 / B 119 / C 144**; tier A every row with a maintainer ruling on record,
+`cross-vendor` across all 823 rows after ru1/wu1/wu2/rj2/nt2/dc1/pr1/cc1/jr1/ua1) and `verification_tier`
+(the evidence strength: **A 560 / B 119 / C 144**; tier A every row with a maintainer ruling on record,
 tier B inside the preregistered validation study's measured frame). ADM0 roll-up rows carry both
 blank, being derived arithmetic rather than adjudicated verdicts. Full
 semantics: `data/PROVENANCE.md`.
 
-`data/water_separated_pairs.csv` lists the **824 ADM1** water-only
-pairs with a `has_bridge` flag (798 on a shared edge + 26 between non-touching units,
+`data/water_separated_pairs.csv` lists the **823 ADM1** water-only
+pairs with a `has_bridge` flag (797 on a shared edge + 26 between non-touching units,
 all from `data/water_classification_pairs.csv`, Stage 3), plus **19 ADM0** country
 pairs rolled up from them (a
 country pair is water-only iff *all* its ADM1 crossings are, and has a bridge
 iff *any* does). 277 rows come from the first classification round (218 river / 59 lake), every row
 carrying a cross-vendor re-adjudication — river rows from ru1 (2026-07-21),
 lake-class rows from wu1 (2026-07-25) — correction history in `CHANGELOG.md`.
-The other 547 — 521 existing edges classified water-only and 26 non-touching
+The other 546 — 520 existing edges classified water-only and 26 non-touching
 water borders added as edges — come from the 2026-07 run of the water screens over
 every edge (audit batches b1–b6 and the 20 km-hold tranche) and the campaigns after
 it (composition: `data/PROVENANCE.md`), every row nominated by the
@@ -669,7 +671,7 @@ every shipped verdict human- or dual-AI-verified with per-row provenance in
 the water file's `source` column —
 all of it applied in one pass by the idempotent engine
 `scripts/apply_overlays.py` (Stage 3; full provenance in
-`data/PROVENANCE.md`). Forty-six of these 547 rows were first found by
+`data/PROVENANCE.md`). Forty-six of these 546 rows were first found by
 earlier campaigns now retired as nomination steps (2026-09-09) and folded
 in with their discovery provenance retained in `source`: the 17 hydro-water and
 10 hydro-lakes rows (the 2026-07-02/04 HydroRIVERS/HydroLAKES geodesic 500 m
@@ -681,17 +683,17 @@ the 13 river rows of the 5 km/10 km widening re-screens (ru1 fold,
 2026-07-21), the 5 river rows of the ~1 km near-miss net (rg1 fold,
 2026-07-22) and the Skadar lake row of the 1–100 km lake band (lg1 fold,
 2026-07-23) — all independently re-nominated by the current screens
-(whole-graph attributability 824/824). Under
-`moderate`, ADM1 pericoupled edges fall 8,462 → **8,026** and ADM0 country
+(whole-graph attributability 823/823). Under
+`moderate`, ADM1 pericoupled edges fall 8,461 → **8,026** and ADM0 country
 pairs 326 → **321** (the hydro-water rows' GUF↔SUR roll-up — the Maroni
 system, ferry only — joins COD↔TZA, CAF↔COD, NGA↔TCD across Lake Chad,
 and the roll-up GUY↔SUR — the ferry-only Corentyne — as moderate-view
 subtractions; the 14 bridged roll-ups, BEN↔NER and MWI↔TZA among them, move only
 stringent; the stringent view ships at **307**). These are the views with
 `de_facto_borders=True`; under the default `False`, which drops the disputed
-overlay, ADM1 edges fall 8,446 → 8,010 and ADM0 pairs 323 → 318 (304 stringent).
+overlay, ADM1 edges fall 8,445 → 8,010 and ADM0 pairs 323 → 318 (304 stringent).
 
-**Adjudication design.** Every water-only verdict on record — the 824 shipped
+**Adjudication design.** Every water-only verdict on record — the 823 shipped
 rows and every rejected candidate in the audit record — was set by one design
 run *downstream* of the deterministic screens: a **cross-vendor two-pass** in
 which the research pass ran on OpenAI's GPT-5.6 Sol, as a web-enabled agent in
@@ -708,17 +710,17 @@ cannot adjudicate the second; both carry the maintainer's ruling. Both passes ar
 research`, `Sonnet-5 adversarial judgment` — in the per-row `source` strings and in
 the campaign paragraphs below. Every shipped row stands on both passes at high
 confidence with nothing flagged (263, the web judgment of 2026-10-03) or on a
-maintainer ruling (561), and every row's fixed-crossing flag was decided by the same
+maintainer ruling (560), and every row's fixed-crossing flag was decided by the same
 two-model design in the four-layer procedure below (OSM Overpass screen,
 GPT-5.6 Sol research, Sonnet-5 adversarial judgment, location test; maintainer
 rulings on every challenge).
 One rule closes every rejection: a candidate that both passes reject at high
 confidence with nothing flagged is rejected; a rejection below high confidence, or
 flagged by the judge or for a marine water body, is listed for the maintainer, who
-may override it; a disagreement goes to a maintainer ruling. Of the 2,827 rejected
-nominations (2,486 of the edge screens, 341 of the corridor census), 1,864 were
-closed by the two passes alone, 674 were listed and not overridden, and 289 rest
-on a maintainer ruling (`jr1` and `ua1` below).
+may override it; a disagreement goes to a maintainer ruling. Of the 2,828 rejected
+nominations (2,487 of the edge screens, 341 of the corridor census), 1,864 were
+closed by the two passes alone, 674 were listed and not overridden, and 290 rest
+on a maintainer ruling (`jr1`, `ua1` and the rulings of 2026-12-20 below).
 Candidate coverage is fixed by the buffer-independent full-database
 HydroRIVERS/HydroLAKES sweeps and the whole-graph screens — complete
 relative to those datasets' documented floors, a coverage claim rather than a
@@ -741,9 +743,9 @@ widening re-screens, the 2026-07-02/04 HydroRIVERS/HydroLAKES cross-checks and,
 for the first-round classification, the original ~60%-within-2.5 km river screen.
 Re-running the whole-graph attributability check on the shipped data
 (`build_data/water_screen_rebuild/hydro_fold/attributability_check.py`) shows
-every shipped water row nominated by the current screens alone — all 798 rows on
+every shipped water row nominated by the current screens alone — all 797 rows on
 a shared border by the edge screens on their border arc (the 277 first-round rows
-and the 521 later ones alike, none by a combined screen or the union alone) and
+and the 520 later ones alike, none by a combined screen or the union alone) and
 the 26 non-touching rows by the corridor census — so no shipped row depends on a retired net. The corridor census was itself
 re-derived on 2026-09-10 (v2: HydroLAKES joins NE lakes; the HydroRIVERS buffer is
 geodesic and discharge-laddered, where the 2026-07 run buffered in planar degrees;
@@ -759,7 +761,7 @@ floor had set aside): all 33 rejected on convergent verdicts (15 sea-separated, 
 gaps), the floor withdrawn — the presence rule nominates, it does not drop (record:
 `build_data/water_screen_rebuild/corridor_census_v2/`). Its population, since 2026-09-27
 (`cc1` below), is every pair within 100 km of each other on the ground that was not already an edge, 23,485
-pairs on the build's polygons, the 80 that meet only at a point included (the 7 that meet along a
+pairs on the build's polygons, the 80 that meet only at a point included (the 8 that meet along a
 line are the denylisted contacts, which it leaves out; the pairs the census itself led to stay in its counts,
 the 26 non-touching water rows and Samukh↔Yevlakh, a point contact added as a land edge); the 100 km reach is
 checked against the
@@ -1369,9 +1371,29 @@ now meets the rule: 263 stand on both passes at high confidence with nothing fla
 border arc the screens' 3,291 nominations are now 798 water-only + 7 false contacts + 2,486 rejected. Attributability
 824/824. Record: `build_data/water_screen_rebuild/uniform_acceptance/` (`SPEC_ua1_*`, `ua1_*`).
 
+**Three rulings from the validation sample of December 2026 (2026-12-20).** The rating of a validation sample (plan
+`docs/VALIDATION_SAMPLING_PLAN_2026-12.md`, results `docs/VALIDATION_STUDY_2026-12.md`) led to three maintainer rulings
+on 2026-12-20. Cuvette↔Plateaux (COG003↔COG009, the Alima) has a fixed crossing: the RN2 road bridge over the Alima at
+Oyo (OpenStreetMap way 79513670) has its ends in the two departments, the Alima being their boundary (Congo's Loi n°
+13-2017); the World Bank line runs about 1.1 km off the river at Oyo, so the ruling overrides the location test. Its
+flag (no crossing) had been closed by a clean two-model confirmation in `ca1`. Kelantan↔Narathiwat (MYS003↔THA032, the
+Golok) is not water-only: the Golok is the boundary only from the sea to its source at Bukit Jeli, and west of it the
+boundary follows a watershed (the Anglo-Siamese protocol of 1909; US Department of State, International Boundary Study
+57), where the World Bank line's western ~25 km lies 0.5–2 km from any stream; under Standard M a named watershed
+stretch defeats water-only, and the pair stays an ordinary edge. It was a tier A row of the 2026-07 run (batch b2) with
+a fixed crossing, its flag closed by a clean two-model confirmation. Hiroshima↔Kagawa (JPN007↔JPN016) is not adjacent:
+Kagawa's World Bank polygon is one shape of 3,893 km² against the prefecture's 1,877 km² of land, covering part of the
+Seto Inland Sea, and the 14.72 km contact lies along that sea area; the two share no land boundary. No screen had
+nominated it; it is denylisted (`docs/FUTURE_EDGE_AUDITS.md` #21). Water-only 824 → **823** (388/436 → **388/435**;
+river 711, lake 112); edges 8,462 → **8,461**; moderate 8,026 and stringent 7,638 unchanged; ADM0 326/321/307
+unchanged; tier A 561 → **560**; the denylist 7 → **8**. Every shipped row meets the rule: 263 stand on both passes at
+high confidence with nothing flagged and 560 on a maintainer ruling. Over the 8,426 pairs with a border arc the
+screens' 3,291 nominations are now 797 water-only + 7 false contacts + 2,487 rejected; the 5,135 not nominated are
+5,134 edges and Hiroshima↔Kagawa. Attributability 823/823. Record: `build_data/water_screen_rebuild/validation_2026-12/`.
+
 **`has_bridge` classification.** A pair is `True` iff a road/rail **bridge,
 causeway, dam-top road, or tunnel** (not a ferry — ferries are OSM relations and
-are excluded) lies in **both** units. Every one of the 824 flags was adjudicated
+are excluded) lies in **both** units. Every one of the 823 flags was adjudicated
 by the **two-model design** of the water-only judgment (campaign `ca1`, above; the 63
 rows classified water-only on 2026-10-02 when they were classified, `jr1` above, their
 judgment run again on Sonnet 5 and five of them ruled again in `ua1`, above), in
@@ -1397,12 +1419,13 @@ units, both distances located and measured on the ground (a mid-span pin over a
 water strip the source assigns to neither unit),
 750 m–3 km flagged as a bank-line gap for maintainer judgment, farther treated
 as a wrong-unit citation. The water-only re-adjudication's gate sorts the rows: a clean
-high-confidence confirmation by both passes closes a flag (401 rows); the maintainer checks every
+high-confidence confirmation by both passes closes a flag (399 rows); the maintainer checks every
 other confirmation (270) and gives a **map ruling** wherever the passes challenge the flag or
 disagree (90 shipped rows); a row that has no flag yet takes the flag the maintainer sets, the
 passes' common answer on 57 rows and a ruling on the six where they disagree (one on 2026-10-02,
 five on 2026-10-04); a flag changes only
-on a ruling, and each row's `source` carries its two-model verdict and outcome. The flag is therefore a **reviewed static artifact**, shipped directly;
+on a ruling (one closed flag, Cuvette↔Plateaux, was changed by the ruling of 2026-12-20 above, which
+overrides the location test), and each row's `source` carries its two-model verdict and outcome. The flag is therefore a **reviewed static artifact**, shipped directly;
 the Stage 3–4 engine (`scripts/apply_overlays.py`) copies it from the reviewed
 water file and computes only the deterministic ADM0 roll-up. Method, error taxonomy
 and per-pair sources of the June run: `BRIDGE_CLASSIFICATION_METHODOLOGY.md`; the screen's record:
@@ -1439,7 +1462,7 @@ and per-pair sources of the June run: `BRIDGE_CLASSIFICATION_METHODOLOGY.md`; th
   Great Lakes crossings — Michigan and New York — and the five later
   additions ALB011↔ALB017, IRL002↔IRL024, LVA001↔LVA096, NLD011↔NLD012, SLV003↔SLV004), and
   `stringent` keeps none.
-  `lenient` therefore equals the shipped base adjacency (8,462 edges, or 8,446
+  `lenient` therefore equals the shipped base adjacency (8,461 edges, or 8,445
   under the default `de_facto_borders=False`).
 
 ## 9. Name resolution (lookup layer)

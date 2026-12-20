@@ -1117,9 +1117,9 @@ All other pairs are telecoupled (geographically distant). Based on
 current ISO 3166-1 alpha-3 country codes (World Bank Official
 Boundaries, 2026-05-14 release; see `data/PROVENANCE.md`). A second,
 subnational database connects 3,374 first-level administrative (ADM1)
-regions in 196 countries through border pairs (8,446 under `lenient`, 8,010
+regions in 196 countries through border pairs (8,445 under `lenient`, 8,010
 under `moderate`, 7,622 under `stringent`; with `de_facto_borders=True`,
-8,462, 8,026 and 7,638);
+8,461, 8,026 and 7,638);
 regions are identified by World Bank codes such as `MEX014`. An optional
 maritime layer adds, for countries only, the 387 country pairs whose waters
 share a maritime boundary (*Maritime adjacency*, below).
