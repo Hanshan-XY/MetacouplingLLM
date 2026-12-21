@@ -7,6 +7,17 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+## [0.3.3] — 2026-12-20
+
+A patch release with three corrections to the subnational (ADM1) adjacency
+data, found by a second validation sample: Cuvette–Plateaux has a fixed
+crossing, Kelantan–Narathiwat is an ordinary land border instead of a
+water-only one, and Hiroshima–Kagawa are not adjacent. Default lookups
+now hold 8,445 ADM1 pairs (8,461 with `de_facto_borders=True`); country
+pairs are unchanged. The plan, scripts and results of the validation are
+in the repository, and the maps' legends no longer list the grey
+background. No documented API changes.
+
 ### Changed
 
 - **The maps' legends no longer list the grey background.** The country
