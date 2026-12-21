@@ -7,6 +7,13 @@ file. The format is loosely based on
 
 ## [Unreleased]
 
+### Documentation
+
+- **The README states the licence of the 202 paraphrased summaries in the RAG
+  corpus.** The MIT licence covers them, like the package's other data files,
+  but not the papers they describe. The `License` line in each summary gives
+  the licence recorded for its source paper.
+
 ## [0.3.3] — 2026-12-20
 
 A patch release with three corrections to the subnational (ADM1) adjacency

@@ -193,7 +193,9 @@ texts keeps its own Creative Commons licence; 55 of them are for
 non-commercial use only (CC BY-NC, BY-NC-SA or BY-NC-ND), and the BY-NC-ND
 texts are included unaltered (their reference lists and other back matter are
 left out). The other 202 papers are represented only by paraphrased summaries
-that contain no source text.
+that contain no source text. The MIT licence covers these summaries, but not
+the papers they describe; the `License` line in each summary gives the licence
+recorded for its source paper.
 
 The country pairs in `src/metacouplingllm/data/maritime_adjacency_pairs.csv`
 are derived from the Maritime Boundaries Geodatabase, version 12, of the
